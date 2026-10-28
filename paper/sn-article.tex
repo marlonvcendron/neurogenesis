@@ -149,9 +149,9 @@ in response to any given input arriving from the entorhinal cortex (EC), the mai
 chavlisDendrites2017}.
 
 The DG is also one of the few regions of the adult mammalian brain that sustains adult neurogenesis, continually generating new
-GCs throughout life \citep{altmanAutoradiographic1965, mingAdult2011}. These cells mature over several weeks, passing through a
-critical window at roughly 4--7 weeks of age during which the immature granule cells (iGCs) are still only partially integrated
-into the circuit yet markedly more excitable than their mature counterparts (mGCs) \citep{espositoNeuronal2005,
+GCs throughout life \citep{altmanAutoradiographic1965, mingAdult2011}. In rats, these cells mature over several weeks, passing
+through a critical window at roughly 4--7 weeks of age during which the immature granule cells (iGCs) are still only partially
+integrated into the circuit yet markedly more excitable than their mature counterparts (mGCs) \citep{espositoNeuronal2005,
 aimoneRegulation2014, denoth-lippunerFormation2021}. Enhancing neurogenesis has been shown to improve behavioral pattern
 separation \citep{sahayIncreasing2011}, showing that these cells are central to the DG's discriminative function.
 
@@ -491,7 +491,7 @@ the network to stabilize. Separation was then read from the overlap between the 
 output (GCs or pCA3 cells). The output pattern is a binary vector of length $N$, the number of cells in the principal cell
 population of an area, be it GCs or pCA3s, whose entries are 1 for neurons that fired at least once during the
 \SI{1000}{\milli\second} window and 0 otherwise\footnote{Computing pattern separation from graded spike counts instead of binary
-activation was also considered, but it yields nearly identical results (Pearson $r = 0.99$).}. For a pair of patterns $A^{(l)}$
+activation yields nearly identical results.}. For a pair of patterns $A^{(l)}$
 and $B^{(l)}$, with $l \in \{in, out\}$ for input and output, the pattern distance $D_p^{(l)}$ is defined as:
 
 \begin{equation}
