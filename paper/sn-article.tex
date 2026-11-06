@@ -233,14 +233,15 @@ iGCs are characterized by electrophysiological properties distinct from the mGCs
 Furthermore, to simulate their still-incomplete circuit integration, iGCs receive EC afferent inputs at only a percentage $x_{EC
 \to iGC}$ of the connection probability between the EC and mGCs, and also receive reduced inhibitory inputs from BCs and HIPPs.
 Additionally, some iGCs are known to also directly inhibit mGCs~\citep{lunaAdultborn2019}, so the model includes an inhibitory
-synapse from iGCs onto mGCs. The MC$\to$iGC projection is left unscaled, since MC axons terminate on the proximal dendrites in the
-inner molecular layer while the EC afferents terminate distally \citep{amaralDentate2007}, and the dendrites of an adult-born GC
-extend outwards as it matures \citep{zhaoDistinct2006}, reaching the MC input before the EC one.  Because
-Hippocampome.org~\citep{wheelerHippocampomeorg2023} does not characterize iGCs, six of the nine iGC parameters were fitted to
-electrophysiological data reported by~\citet{espositoNeuronal2005}. Parameter fitting was performed using the
-\citet{nelderSimplex1965} simplex method by minimizing the squared error between the model output and the number and timing of the
-spikes evoked by a range of depolarizing current steps. The membrane capacitance, resting potential and spike peak voltage were
-held fixed (Table~\ref{tab:izhikevich_neuron_params}).
+synapse from iGCs onto mGCs. The same study also reported an NMDA mediated excitation of mGCs by iGCs, but only the inhibition is
+modelled here, as its loss was the more behaviorally consequential of the two \citep{lunaAdultborn2019}. The MC$\to$iGC projection
+is left unscaled, since MC axons terminate on the proximal dendrites in the inner molecular layer while the EC afferents terminate
+distally \citep{amaralDentate2007}, and the dendrites of an adult-born GC extend outwards as it matures \citep{zhaoDistinct2006},
+reaching the MC input before the EC one.  Because Hippocampome.org~\citep{wheelerHippocampomeorg2023} does not characterize iGCs,
+six of the nine iGC parameters were fitted to electrophysiological data reported by~\citet{espositoNeuronal2005}. Parameter
+fitting was performed using the \citet{nelderSimplex1965} simplex method by minimizing the squared error between the model output
+and the number and timing of the spikes evoked by a range of depolarizing current steps. The membrane capacitance, resting
+potential and spike peak voltage were held fixed (Table~\ref{tab:izhikevich_neuron_params}).
 
 BCs ($N_{BC} = 60$) are inhibitory cells that ensure sparse GC activation through winner-take-all competition among them
 \citep{coultripCortical1992, chavlisDendrites2017, kimAdult2024}, such that only the most active GCs remain active in a lamella,
@@ -813,7 +814,10 @@ Several simplifications bound these results. Each neuron is reduced to a single 
 controls GC sparsity and separation \citep{chavlisDendrites2017}, and that varies across GC subtypes \citep{maoExcitatory2025}, is
 not represented. The interneuron repertoire is minimal, comprising a single BC and HIPP type in the DG and one inhibitory type in
 CA3 \citep{kopsickFormation2024}, a likely source of the unresolved mGC response. The iGCs are represented as a single static
-population, so the sweep over EC$\to$iGC connectivity samples the maturation range rather than following cells through it.
+population, so the sweep over EC$\to$iGC connectivity samples the maturation range rather than following cells through it. Another
+limitation of this study is that the direct iGC$\to$mGC projection is purely inhibitory, whereas it can also have an excitatory
+component when many iGCs fire together \citep{lunaAdultborn2019}, so including this excitation could weaken the separation gains
+reported here, particularly in the CA3.
 
 The effects on CA3 require further investigation. Because its synapses are held fixed here, the model cannot address how adult
 neurogenesis affects storage and recall in the recurrent CA3 network; introducing synaptic plasticity would allow this to be
