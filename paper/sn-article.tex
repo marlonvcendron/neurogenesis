@@ -320,14 +320,17 @@ When $V_m$ reaches the peak value $V_{\text{peak}}$, a spike is emitted, $V_m$ i
 $V_{\min}$, and the recovery variable is incremented by $d$, which makes the following spikes harder to elicit.
 
 The parameters of two cell types were not taken from Hippocampome.org~\citep{wheelerHippocampomeorg2023}. Because it does not
-characterize iGCs, six of the nine iGC parameters were fitted to electrophysiological data reported
-by~\citet{espositoNeuronal2005}. Parameter fitting was performed using the \citet{nelderSimplex1965} simplex method by minimizing
-the squared error between the model output and the number and timing of the spikes evoked by a range of depolarizing current
-steps. The membrane capacitance, resting potential and spike peak voltage were held fixed
-(Table~\ref{tab:izhikevich_neuron_params}). The HIPP parameters provided by Hippocampome.org reproduce a rebound burst firing, in
-which a burst of spikes occurs following the termination of the hyperpolarization. However, strong hyperpolarization produced
-excessively prolonged bursts that destabilized the network simulations. Therefore, the HIPP parameters were instead adopted from
-\citet{modakIzhikevich2018}.
+characterize iGCs, five of the nine iGC parameters ($k$, $a$, $b$, $d$ and $V_t$) were fitted with the \citet{nelderSimplex1965}
+simplex method to the responses of iGCs reported by \citet[Table~1 and Figure~6B]{espositoNeuronal2005}. $C_m$ and $V_{peak}$ were
+fixed to the values measured in the paper, and $V_r$ and $V_{min}$ were also held fixed. The fit minimized the squared error
+between the simulated and target spike counts during \SI{500}{\milli\second} depolarizing current steps of 20, 40, 60 and
+\SI{80}{\pico\ampere} (1, 5, 10 and 16 spikes, respectively), together with the latency of the first spike at
+\SI{20}{\pico\ampere} (about \SI{140}{\milli\second}) and the variability of the interspike intervals at \SI{40}{\pico\ampere}.
+The resulting parameters (Table~\ref{tab:izhikevich_neuron_params}) approximate these targets, producing 2, 5, 9 and 12 spikes at
+the four current steps, with the first spike at \SI{20}{\pico\ampere} occurring at about \SI{200}{\milli\second}. The HIPP
+parameters provided by Hippocampome.org reproduce a rebound burst firing, in which a burst of spikes occurs following the
+termination of the hyperpolarization. However, strong hyperpolarization produced excessively prolonged bursts that destabilized
+the network simulations. Therefore, the HIPP parameters were instead adopted from \citet{modakIzhikevich2018}.
 
 \begin{table*}[htbp]
 \centering
