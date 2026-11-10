@@ -237,11 +237,7 @@ synapse from iGCs onto mGCs. The same study also reported an NMDA mediated excit
 modelled here, as its loss was the more behaviorally consequential of the two \citep{lunaAdultborn2019}. The MC$\to$iGC projection
 is left unscaled, since MC axons terminate on the proximal dendrites in the inner molecular layer while the EC afferents terminate
 distally \citep{amaralDentate2007}, and the dendrites of an adult-born GC extend outwards as it matures \citep{zhaoDistinct2006},
-reaching the MC input before the EC one.  Because Hippocampome.org~\citep{wheelerHippocampomeorg2023} does not characterize iGCs,
-six of the nine iGC parameters were fitted to electrophysiological data reported by~\citet{espositoNeuronal2005}. Parameter
-fitting was performed using the \citet{nelderSimplex1965} simplex method by minimizing the squared error between the model output
-and the number and timing of the spikes evoked by a range of depolarizing current steps. The membrane capacitance, resting
-potential and spike peak voltage were held fixed (Table~\ref{tab:izhikevich_neuron_params}).
+reaching the MC input before the EC one.
 
 BCs ($N_{BC} = 60$) are inhibitory cells that ensure sparse GC activation through winner-take-all competition among them
 \citep{coultripCortical1992, chavlisDendrites2017, kimAdult2024}, such that only the most active GCs remain active in a lamella,
@@ -249,11 +245,6 @@ whereas the others are suppressed. HIPPs ($N_{HIPP} = 60$) also contribute to th
 global inhibition to all GCs in a lamella. MCs ($N_{MC} = 100$) are excitatory hilar cells that receive excitation from GCs and
 project back to GCs, BCs, HIPPs and other MCs via cross-lamellar connections. Although direct MC to GC projections are excitatory,
 their net effect is generally inhibitory through the control of BCs and HIPPs~\citep{myersRole2009, scharfmanHilar2013}.
-
-The HIPP parameters provided by Hippocampome.org \citep{wheelerHippocampomeorg2023} reproduce a rebound burst firing, in which a
-burst of spikes occurs following the termination of the hyperpolarization. However, strong hyperpolarization produced excessively
-prolonged bursts that destabilized the network simulations. Therefore, the HIPP parameters were instead adopted from
-\citet{modakIzhikevich2018}.
 
 CA3, unlike the DG, does not follow a lamellar structure in the model, as it forms a far more integrative neural
 network~\citep{pakHippocampal2022, watsonHuman2025}. It holds $N_{pCA3} = 600$ pCA3 cells and $N_{iCA3} = 60$ iCA3 cells, the
@@ -327,6 +318,16 @@ u \gets u + d
 
 When $V_m$ reaches the peak value $V_{\text{peak}}$, a spike is emitted, $V_m$ is reset to the after-spike potential
 $V_{\min}$, and the recovery variable is incremented by $d$, which makes the following spikes harder to elicit.
+
+The parameters of two cell types were not taken from Hippocampome.org~\citep{wheelerHippocampomeorg2023}. Because it does not
+characterize iGCs, six of the nine iGC parameters were fitted to electrophysiological data reported
+by~\citet{espositoNeuronal2005}. Parameter fitting was performed using the \citet{nelderSimplex1965} simplex method by minimizing
+the squared error between the model output and the number and timing of the spikes evoked by a range of depolarizing current
+steps. The membrane capacitance, resting potential and spike peak voltage were held fixed
+(Table~\ref{tab:izhikevich_neuron_params}). The HIPP parameters provided by Hippocampome.org reproduce a rebound burst firing, in
+which a burst of spikes occurs following the termination of the hyperpolarization. However, strong hyperpolarization produced
+excessively prolonged bursts that destabilized the network simulations. Therefore, the HIPP parameters were instead adopted from
+\citet{modakIzhikevich2018}.
 
 \begin{table*}[htbp]
 \centering
