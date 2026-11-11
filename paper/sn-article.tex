@@ -578,10 +578,9 @@ the standard error of the mean (SEM) reported as the error.
 
 \citet{mchughAdultborn2022} showed \textit{in vivo} that briefly activating immature (4--7 weeks) adult-born GCs recruits
 hippocampal interneurons and increases population sparsity in the DG and CA3. To test whether the model reproduces these circuit
-effects, iGCs were activated directly through current injection and the response of every population was measured. This
-current pulse is a transient stimulation protocol, independent of the EC$\to$iGC connection probability, and leaves the
-intrinsic excitability of the iGCs unchanged. The same EC$\to$iGC connection probability variants as in the pattern-separation
-experiment were used, each driven by an identical EC input.
+effects, iGCs were activated directly through current injection and the response of every population was measured. The same
+EC$\to$iGC connection probability variants as in the pattern-separation experiment were used, each driven by an identical EC
+input.
 
 In each run, a random half of the iGCs (50 of the 100) received a depolarizing current of \SI{0.5}{\nano\ampere} for
 \SI{5}{\milli\second}, delivered \SI{400}{\milli\second} into the recording window, once network activity had stabilized. This
@@ -825,11 +824,10 @@ Several simplifications bound these results. Each neuron is reduced to a single 
 controls GC sparsity and separation \citep{chavlisDendrites2017}, and that varies across GC subtypes \citep{maoExcitatory2025}, is
 not represented. The interneuron repertoire is minimal, comprising a single BC and HIPP type in the DG and one inhibitory type in
 CA3 \citep{kopsickFormation2024}, a likely source of the unresolved mGC response. The iGCs are represented as a single static
-population, and the different EC$\to$iGC connection probabilities vary only their EC input, while their intrinsic properties,
-dendritic structure and inhibitory inputs are held fixed, so maturation itself is not simulated. Another
-limitation of this study is that the direct iGC$\to$mGC projection is purely inhibitory, whereas it can also have an excitatory
-component when many iGCs fire together \citep{lunaAdultborn2019}, so including this excitation could weaken the separation gains
-reported here, particularly in the CA3.
+population, and the different EC$\to$iGC connection probabilities vary only their EC input, while their intrinsic properties and
+inhibitory inputs are held fixed, so maturation itself is not entirely simulated. Another limitation of this study is that the
+direct iGC$\to$mGC projection is purely inhibitory, whereas it can also have an excitatory component when many iGCs fire together
+\citep{lunaAdultborn2019}, so including this excitation could weaken the separation gains reported here, particularly in the CA3.
 
 The effects on CA3 require further investigation. Because its synapses are held fixed here, the model cannot address how adult
 neurogenesis affects storage and recall in the recurrent CA3 network; introducing synaptic plasticity would allow this to be
