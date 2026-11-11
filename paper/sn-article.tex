@@ -125,12 +125,14 @@ separation, and is one of the few brain regions that generate new neurons throug
 increases population sparsity across both the DG and CA3 (Cornu Ammonis area 3). Whether this circuit-wide effect follows from the
 known DG--CA3 microcircuitry has not been examined in a biophysically detailed model, and existing models of neurogenesis and
 pattern separation are confined to the DG. Here, a spiking model of the DG--CA3 network was built from the Hippocampome.org
-knowledge base and extended with a population of immature GCs (iGCs). Pattern separation and population sparsity were measured
-while the level of neurogenesis and iGC excitability was varied, and the iGCs were then activated directly. Neurogenesis enhanced
-pattern separation in the mature GCs (mGCs) and pushed CA3 in the same direction, mainly by making population activity sparser;
-direct activation of the iGCs recruited inhibitory interneurons throughout the DG and CA3 and increased population sparsity,
-reproducing the effect observed \textit{in vivo}. The sparsifying influence of adult neurogenesis can therefore emerge from the
-known DG--CA3 circuitry and reaches beyond the DG, consistent with a modulatory rather than an encoding role for iGCs.}
+knowledge base and extended with a population of immature GCs (iGCs). Pattern separation and population sparsity were measured in
+a network without neurogenesis and in networks in which 5\% of the GCs were iGCs, whose afferent input was varied to represent one
+aspect of their gradual integration into the circuit and, with it, their influence on the network; the iGCs were then activated
+directly. Neurogenesis enhanced pattern separation in the mature GCs (mGCs) and pushed CA3 in the same direction, mainly by making
+population activity sparser; direct activation of the iGCs recruited inhibitory interneurons throughout the DG and CA3 and
+increased population sparsity, reproducing the effect observed \textit{in vivo}. The sparsifying influence of adult neurogenesis
+can therefore emerge from the known DG--CA3 circuitry and reaches beyond the DG, consistent with a modulatory rather than an
+encoding role for iGCs.}
 
 \keywords{Adult neurogenesis, Pattern separation, Dentate gyrus, CA3, Spiking neural network, Sparsity}
 
@@ -174,13 +176,13 @@ neurogenesis and pattern separation, however, are confined almost entirely to th
 yangDynamic2025}, and so cannot investigate the influence of iGCs into CA3 and CA1.
 
 This work investigates whether the circuit-wide sparsification observed \textit{in vivo} emerges from the known DG--CA3
-microcircuitry, using a biophysically detailed spiking model of the DG--CA3 network that includes a population of iGCs.
-Pattern separation and population sparsity were measured while the level of adult neurogenesis was varied, and the iGCs
-were then activated directly to probe their effect on the rest of the circuit. Neurogenesis enhanced pattern separation in the
-mGCs and pushed CA3 in the same direction, mainly by making the population activity sparser. Directly activating
-the iGCs recruited inhibitory interneurons throughout the DG and CA3 and increased population sparsity. Together, these results
-support the view of iGCs as modulators that regulate activity across the hippocampal network rather than as
-encoders confined to the DG\@.
+microcircuitry, using a biophysically detailed spiking model of the DG--CA3 network that includes a population of iGCs. Pattern
+separation and population sparsity were compared between networks with and without iGCs, across a range of EC$\to$iGC connection
+probabilities, and the iGCs were then activated directly to probe their effect on the rest of the circuit. Neurogenesis enhanced
+pattern separation in the mGCs and pushed CA3 in the same direction, mainly by making the population activity sparser. Directly
+activating the iGCs recruited inhibitory interneurons throughout the DG and CA3 and increased population sparsity. Together, these
+results support the view of iGCs as modulators that regulate activity across the hippocampal network rather than as encoders
+confined to the DG\@.
 
 \section{Methods}\label{methods}
 
@@ -409,7 +411,7 @@ of its membrane equation (Equation~\ref{eq_izhikevich_1}).
                     the same lamella; cross-lamellar connections occur between cells of one lamella and
                     all others. The connection probability $P$ refers to the percentage of connections
                     between neuronal populations according to the connection condition.
-                    * iGCs were simulated with multiple different EC$\to$iGC excitability levels}
+                    * iGCs were simulated with multiple different EC$\to$iGC connection probabilities}
 \label{tab:synapse_params}
 \renewcommand{\arraystretch}{1.2}
 \setlength{\tabcolsep}{4pt}
@@ -457,19 +459,22 @@ $\vcenter{\hbox{\includegraphics[height=1.5em]{ica3.png}}}$ iCA3 & $\vcenter{\hb
 
 Pattern separation was quantified following \citet{kimEffect2024}. To probe its dependence on input similarity and on adult
 neurogenesis, 11 variants of the network were compared: a control without neurogenesis ($N_{mGC} = 2000$) and 10 with neurogenesis
-($N_{mGC} = 1900$, $N_{iGC} = 100$) at increasing levels of EC$\to$iGC excitability, as illustrated in Figure~\ref{fig:pipeline}.
-This level, ranging from 10\% to 100\% in increments of 10\%, fixes the EC to iGC connection probability as a percentage relative
-to that of the mGCs: with 100\% matching the mGC connection probability, and 10\% meaning one tenth of that probability, and so
-represents the still-incomplete dendritic integration of the iGCs. Because iGCs acquire their entorhinal input only gradually over
-the 4--7 week maturation window \citep{espositoNeuronal2005, aimoneRegulation2014}, no single value of this excitability is
-representative of the immature population; the full range was therefore swept, rather than assuming one level, with lower values
-corresponding to earlier, less integrated cells and higher values to more mature ones approaching the connectivity of the mGCs.
-Each variant was presented with 30 sets of 10 input patterns, a set being one randomly generated reference pattern together with 9
-derivatives of it graded from 90\% down to 10\% similarity. An input pattern is a binary vector of length $N_{EC} = 400$ encoding
-the state of each EC neuron, its active neurons firing as Poisson processes at \SI{40}{\hertz} and exactly 10\% (40 neurons) being
-active in every pattern. A pattern of similarity $X\%$ was obtained by keeping a random fraction of $X\%$ of the reference
-pattern's active neurons and moving the remaining $(100 - X)\%$ to previously inactive neurons, which preserves the 10\% activity
-level.
+($N_{mGC} = 1900$, $N_{iGC} = 100$) at increasing EC$\to$iGC connection probabilities, as illustrated in
+Figure~\ref{fig:pipeline}. The proportion of iGCs is the same in all 10 variants; only the EC$\to$iGC connection probability
+changes, ranging from 10\% to 100\% of the EC$\to$mGC connection probability in increments of 10\%, and so represents the
+still-incomplete dendritic integration of the iGCs. Because iGCs acquire their entorhinal input only gradually over the 4--7 week
+maturation window \citep{espositoNeuronal2005, aimoneRegulation2014}, no single value of this probability is representative of the
+immature population; the full range was therefore simulated, rather than assuming one level, with lower values corresponding to
+earlier, less integrated cells and higher values to more mature ones approaching the connectivity of the mGCs. Varying this
+probability captures only one aspect of maturation: the intrinsic properties of the iGCs (Section~\ref{sec:neuron_model}) and
+their inhibitory inputs are the same in all variants, so the changes in dendritic development \citep{espositoNeuronal2005,
+zhaoDistinct2006}, intrinsic excitability \citep{espositoNeuronal2005, piattiNeurogenesis2013} and inhibitory integration
+\citep{espositoNeuronal2005, aimoneRegulation2014} that accompany maturation are not represented. Each variant was presented with
+30 sets of 10 input patterns, a set being one randomly generated reference pattern together with 9 derivatives of it graded from
+90\% down to 10\% similarity. An input pattern is a binary vector of length $N_{EC} = 400$ encoding the state of each EC neuron,
+its active neurons firing as Poisson processes at \SI{40}{\hertz} and exactly 10\% (40 neurons) being active in every pattern. A
+pattern of similarity $X\%$ was obtained by keeping a random fraction of $X\%$ of the reference pattern's active neurons and
+moving the remaining $(100 - X)\%$ to previously inactive neurons, which preserves the 10\% activity level.
 
 \begin{figure*}[!tp]
     \centering
@@ -477,8 +482,8 @@ level.
     \caption{Diagram of the input and output pattern generation protocol.
     \textbf{(a)} Input patterns are generated in sets of 10 patterns of size $N_{EC} = 400$; the first is generated randomly and
     the remaining ones are generated from it at different levels of similarity by randomly activating and deactivating neurons.
-    \textbf{(b)} 11 model variants are simulated: one without neurogenesis and 10 with neurogenesis at different excitability
-    levels, from 100\% down to 10\% excitability.
+    \textbf{(b)} 11 model variants are simulated: one without neurogenesis and 10 with neurogenesis (5\% iGCs) at different
+    EC$\to$iGC connection probabilities, from 100\% down to 10\% of the EC$\to$mGC connection probability.
     \textbf{(c)} Spike trace of EC neurons during a simulation; each generated
     pattern corresponds to the activation of EC neurons, with active neurons spiking at a frequency of \SI{40}{\hertz}; each of
     the 11 models is exposed to 30 sets of 10 input patterns, totaling 300 simulations of \SI{1300}{\milli\second} each.
@@ -574,8 +579,10 @@ the standard error of the mean (SEM) reported as the error.
 
 \citet{mchughAdultborn2022} showed \textit{in vivo} that briefly activating immature (4--7 weeks) adult-born GCs recruits
 hippocampal interneurons and increases population sparsity in the DG and CA3. To test whether the model reproduces these circuit
-effects, iGCs were activated directly through current injection and the response of every population was measured. The same
-EC$\to$iGC excitability variants as in the pattern-separation experiment were used, each driven by an identical EC input.
+effects, iGCs were activated directly through current injection and the response of every population was measured. This
+current pulse is a transient stimulation protocol, independent of the EC$\to$iGC connection probability, and leaves the
+intrinsic excitability of the iGCs unchanged. The same EC$\to$iGC connection probability variants as in the pattern-separation
+experiment were used, each driven by an identical EC input.
 
 In each run, a random half of the iGCs (50 of the 100) received a depolarizing current of \SI{0.5}{\nano\ampere} for
 \SI{5}{\milli\second}, delivered \SI{400}{\milli\second} into the recording window, once network activity had stabilized. This
@@ -645,32 +652,32 @@ evidence that the network behaves plausibly.
 \subsection{Effects of adult neurogenesis on pattern separation metrics in the DG and CA3}\label{sec:res_separation}
 
 
-Figure~\ref{fig:dg-activity} shows that, with neurogenesis, the mGC population activation drops, and with each increasing level of
-iGC excitability the mGC activation decreases further, from 7.9\% in the control network to 3.6\% at the highest excitability; the
-opposite is true for the iGC population, since higher levels of excitability are expected to make the iGCs more active, with
-almost 90\% of the iGC population being active for the highest level of excitability simulated. This happens because of the
+Figure~\ref{fig:dg-activity} shows that, with neurogenesis, the mGC population activation drops, and with each increase in the
+EC$\to$iGC connection probability the mGC activation decreases further, from 7.9\% in the control network to 3.6\% at the highest
+probability; the opposite is true for the iGC population, since more EC input is expected to make the iGCs more active, with
+almost 90\% of the iGC population being active at the highest probability simulated. This happens because of the
 feedforward inhibition exerted by iGCs upon mGCs, via iGC $\to$ mGC, iGC $\to$ BC/HIPP $\to$ mGC and iGC $\to$ MC $\to$ BC/HIPP
-$\to$ mGC\@. For increasing levels of iGC excitability, as mGC activity decreases and iGC activity increases, an equilibrium of
+$\to$ mGC\@. For increasing EC$\to$iGC connection probabilities, as mGC activity decreases and iGC activity increases, an equilibrium of
 approximately 8\% of the entire GC population (iGCs and mGCs counted together) stays active, similarly to the control model
 without neurogenesis.
 
 This lower activation seen in the mGC population with adult neurogenesis directly affects pattern separation: with fewer neurons
 active for a given pattern, the sparser coding leads to an increase in the mGC pattern separation degree, which rose monotonically
-with iGC excitability from $\mathcal{S}_D = 2.40$ in the control network to $5.80$ at full excitability (Spearman $\rho = 1.00$,
+with the EC$\to$iGC connection probability from $\mathcal{S}_D = 2.40$ in the control network to $5.80$ at 100\% (Spearman $\rho = 1.00$,
 $p < 10^{-6}$; Figure~\ref{fig:dg-separation}). Resolved by input similarity, the mGC separation showed the same ordering at every
 level, being strongest for the most similar inputs and higher than the control across the whole similarity range (Online
 Resource~1, Figure~S1). The two GC types, however, behave in opposite ways. Taken on their own, the iGC outputs never
-separate their inputs ($\mathcal{S}_D < 1$, falling from $0.45$ to $0.20$ as excitability rises), acting instead as pattern
+separate their inputs ($\mathcal{S}_D < 1$, falling from $0.45$ to $0.20$ as the connection probability rises), acting instead as pattern
 integrators, as also reported by~\citet{kimEffect2024}. When the whole GC population is considered together, pattern
-separation remains above one but decreases with iGC excitability (from $\mathcal{S}_D = 2.40$ to $1.22$; $\rho = -0.96$, $p <
-10^{-5}$). Because the total GC activation stays near 8\% across excitability levels, this decline is driven almost
+separation remains above one but decreases with the EC$\to$iGC connection probability (from $\mathcal{S}_D = 2.40$ to $1.22$;
+$\rho = -0.96$, $p < 10^{-5}$). Because the total GC activation stays near 8\% across connection probabilities, this decline is driven almost
 entirely by a loss of output decorrelation, the mean pairwise correlation between output patterns rising from $0.14$ to $0.55$,
 rather than by any change in activation. Since the role of iGCs is thought to be the modulation of network activity rather than
 the encoding of information~\citep{mchughAdultborn2022, folszAdultborn2023}, the relevant quantity is the separation achieved by
 the encoding population, the mGCs, which is enhanced by neurogenesis.
 
 The same analysis applied to the pCA3 population (Figures~\ref{fig:ca3-activity} and~\ref{fig:ca3-separation}) shows that its mean
-activation also decreases with neurogenesis and iGC excitability, from 29.7\% to 24.1\%, while its separation degree increases in
+activation also decreases with neurogenesis and with the EC$\to$iGC connection probability, from 29.7\% to 24.1\%, while its separation degree increases in
 the same direction as that of the mGCs, from $\mathcal{S}_D = 0.51$ to $0.69$ ($\rho = +0.98$, $p < 10^{-5}$). Unlike the DG,
 however, the pCA3 separation degree remains below one throughout: by the definition described in Equation~\ref{eq:sd}, the CA3
 keeps its outputs more alike than its inputs. This is expected of a region whose recurrent connectivity supports autoassociation
@@ -681,8 +688,9 @@ turn the CA3 into a separator, but pushes it toward separation.
 \begin{figure*}[!tp]
     \centering
     \includegraphics[width=\linewidth]{Fig4.pdf}%
-    \caption{Effects of adult neurogenesis and iGC excitability on activation, pattern separation and sparsity in the DG and CA3.
-        In every panel the horizontal axis is the EC$\to$iGC excitability level (10--100\%), each point is the mean over the 30
+    \caption{Effects of adult neurogenesis and EC$\to$iGC connection probability on activation, pattern separation and sparsity
+        in the DG and CA3. In every panel the horizontal axis is the EC$\to$iGC connection probability (10--100\% of the
+        EC$\to$mGC probability), each point is the mean over the 30
         pattern sets, shaded bands show the SEM and the dashed black line marks the control network without neurogenesis.
         \textbf{(a)} Mean population activation of DG GCs\@. \textbf{(b)} Pattern separation degree $\mathcal{S}_D$ of DG GCs; the
         grey dashed line marks $\mathcal{S}_D = 1$, above which the output patterns are more distinct than their inputs.
@@ -698,8 +706,8 @@ turn the CA3 into a separator, but pushes it toward separation.
 \subsection{Contributions of sparsification and decorrelation to the separation degree}\label{sec:res_sparsity}
 
 Figure~\ref{fig:sparsity_gini} shows that the sparsity indices of both the DG and the CA3 increase with neurogenesis and with the
-progressive excitation of the iGCs, reproducing the central result of \citet{mchughAdultborn2022}, where adult-born GCs
-promote population sparsity throughout the hippocampus. Across the ten excitability levels, the Gini index rose monotonically for
+EC$\to$iGC connection probability, reproducing the central result of \citet{mchughAdultborn2022}, where adult-born GCs
+promote population sparsity throughout the hippocampus. Across the ten connection probabilities, the Gini index rose monotonically for
 the whole GC population (from $0.93$ to $0.96$; Spearman $\rho = +0.99$, $p < 10^{-6}$) and for the pCA3 cells (from
 $0.74$ to $0.78$; $\rho = +0.99$, $p < 10^{-6}$), each above its control value. The Gini index is shown here; the Hoyer measure,
 computed for cross-validation, follows the same trend (Online Resource 1, Figure S2).
@@ -717,7 +725,7 @@ entire GC population behaves the opposite: its decline in separation (Section~\r
 \subsection{Direct iGC activation evokes widespread network responses}\label{sec:res_activation}
 
 Directly injecting current into half of the iGCs propagated through the entire DG--CA3 network, as summarized by the PSTHs of
-Figure~\ref{fig:psth}, pooled over all EC$\to$iGC excitability variants.
+Figure~\ref{fig:psth}, pooled over all EC$\to$iGC connection probability variants.
 
 Within the DG, the MCs were strongly excited and in turn drove strong excitation to the BCs. The BCs responded with a large,
 significant increase in firing, organized as a synchronous population rhythm at $\sim\SI{127}{\hertz}$. The fast-spiking BCs are
@@ -740,7 +748,7 @@ comparable, although the temporal ordering of the responses is preserved.
 Comparing the Gini index of each population between the \SI{50}{\milli\second} windows immediately before and after the pulse
 confirmed that this recruitment of inhibition increased population sparsity in most of the models, the within-trial counterpart of
 the steady-state sparsification reported in Section~\ref{sec:res_sparsity}; the full comparison across populations and
-excitability levels is given in Online Resource 1, Figure S4. Overall, direct iGC activation recruited inhibitory interneurons
+connection probabilities is given in Online Resource 1, Figure S4. Overall, direct iGC activation recruited inhibitory interneurons
 across both the DG and CA3.
 
 \begin{figure}[tbp]
@@ -750,8 +758,8 @@ across both the DG and CA3.
         a z-score relative to a pre-pulse baseline (Equation~\ref{eq:psth_z}) and aligned to the onset of the
         \SI{5}{\milli\second} depolarizing current injected into half of the iGCs. The shaded band marks the pulse, in green for
         the directly stimulated iGCs and in grey for every other population. Bins are \SI{1.5}{\milli\second}
-        wide and span \SIrange{-60}{60}{\milli\second} relative to the pulse; data are pooled over all EC$\to$iGC excitability
-        variants and all trials. Vertical scales differ across panels. The directly driven iGCs (top) dominate during the pulse;
+        wide and span \SIrange{-60}{60}{\milli\second} relative to the pulse; data are pooled over all EC$\to$iGC connection
+        probability variants and all trials. Vertical scales differ across panels. The directly driven iGCs (top) dominate during the pulse;
         downstream, the MCs, BCs and iCA3 cells show strong excitation, the pCA3 cells and HIPPs a weaker inhibition, and the mGCs
         a small biphasic response}\label{fig:psth}
 \end{figure}
@@ -787,7 +795,7 @@ The pCA3 separation degree rises with neurogenesis but stays below one. Of the t
 the activation term that holds it there: the pCA3 population is active at 24\% to 30\% against the 10\% of the input patterns, and
 the measure returns values below one for any code denser than its input, whichever way the correlations move. Measured against the
 GC output that drives it rather than against the EC input, the pCA3 code is the more correlated of the two at low EC$\to$iGC
-excitability and the less correlated at high ones, its own output correlation staying between $0.22$ and $0.28$ while that of the
+connection probabilities and the less correlated at high ones, its own output correlation staying between $0.22$ and $0.28$ while that of the
 GC patterns rises from $0.14$ to $0.55$. The balance between the two factors also differs from the one found in the DG, the rise
 in the pCA3 separation degree being divided roughly two to one between the fall in activation and the gain in orthogonalization,
 against a much larger share for activation in the mGCs.
@@ -819,7 +827,8 @@ Several simplifications bound these results. Each neuron is reduced to a single 
 controls GC sparsity and separation \citep{chavlisDendrites2017}, and that varies across GC subtypes \citep{maoExcitatory2025}, is
 not represented. The interneuron repertoire is minimal, comprising a single BC and HIPP type in the DG and one inhibitory type in
 CA3 \citep{kopsickFormation2024}, a likely source of the unresolved mGC response. The iGCs are represented as a single static
-population, so the sweep over EC$\to$iGC connectivity samples the maturation range rather than following cells through it. Another
+population, so the different EC$\to$iGC connection probabilities sample the maturation range rather than following cells through
+it, and they vary only their EC input, while their intrinsic properties, dendritic structure and inhibitory inputs are held fixed. Another
 limitation of this study is that the direct iGC$\to$mGC projection is purely inhibitory, whereas it can also have an excitatory
 component when many iGCs fire together \citep{lunaAdultborn2019}, so including this excitation could weaken the separation gains
 reported here, particularly in the CA3.
@@ -843,7 +852,7 @@ Additional supporting results are provided in Online Resource 1, which reports t
 activation levels for every cell type (Table S1), the pattern separation of the mGCs resolved by input similarity
 (Figure S1), the population sparsity measured with the Hoyer index as a cross-validation of the Gini results (Figure S2), the
 orthogonalization of the mGC output (Figure S3), the population sparsity immediately before and after direct
-iGC activation for each excitability level (Figure S4), and the post-pulse population rate and power spectrum of every cell type
+iGC activation for each EC$\to$iGC connection probability (Figure S4), and the post-pulse population rate and power spectrum of every cell type
 (Figure S5).
 
 \bmhead{Acknowledgements}
