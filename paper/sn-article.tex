@@ -232,7 +232,7 @@ cells. Each GC connects to the BCs and CA3 neurons within its own lamella and al
 connections with HIPPs and MCs.
 
 iGCs are characterized by electrophysiological properties distinct from the mGCs that make them more excitable than the mGCs.
-Furthermore, to simulate their still-incomplete circuit integration, iGCs receive EC afferent inputs at only a percentage $x_{EC
+Furthermore, as they are not yet fully integrated into the circuit, iGCs receive EC afferent inputs at only a percentage $x_{EC
 \to iGC}$ of the connection probability between the EC and mGCs, and also receive reduced inhibitory inputs from BCs and HIPPs.
 Additionally, some iGCs are known to also directly inhibit mGCs~\citep{lunaAdultborn2019}, so the model includes an inhibitory
 synapse from iGCs onto mGCs. The same study also reported an NMDA mediated excitation of mGCs by iGCs, but only the inhibition is
@@ -461,13 +461,12 @@ Pattern separation was quantified following \citet{kimEffect2024}. To probe its 
 neurogenesis, 11 variants of the network were compared: a control without neurogenesis ($N_{mGC} = 2000$) and 10 with neurogenesis
 ($N_{mGC} = 1900$, $N_{iGC} = 100$) at increasing EC$\to$iGC connection probabilities, as illustrated in
 Figure~\ref{fig:pipeline}. The proportion of iGCs is the same in all 10 variants; only the EC$\to$iGC connection probability
-changes, ranging from 10\% to 100\% of the EC$\to$mGC connection probability in increments of 10\%, and so represents the
-still-incomplete dendritic integration of the iGCs. Because iGCs acquire their entorhinal input only gradually over the 4--7 week
-maturation window \citep{espositoNeuronal2005, aimoneRegulation2014}, no single value of this probability is representative of the
-immature population; the full range was therefore simulated, rather than assuming one level, with lower values corresponding to
-earlier, less integrated cells and higher values to more mature ones approaching the connectivity of the mGCs. Varying this
-probability captures only one aspect of maturation: the intrinsic properties of the iGCs (Section~\ref{sec:neuron_model}) and
-their inhibitory inputs are the same in all variants, so the changes in dendritic development \citep{espositoNeuronal2005,
+changes, ranging from 10\% to 100\% of the EC$\to$mGC connection probability in increments of 10\%. Since iGCs acquire their
+entorhinal input gradually over the 4--7 week maturation window \citep{espositoNeuronal2005, aimoneRegulation2014}, this
+probability is a simple proxy for one aspect of their integration into the circuit, and it also sets how strongly the iGCs act on
+the rest of the network. As no single value is representative of the immature population, the full range was simulated. The
+intrinsic properties of the iGCs (Section~\ref{sec:neuron_model}) and their inhibitory inputs are the same in all variants,
+so the changes in dendritic development \citep{espositoNeuronal2005,
 zhaoDistinct2006}, intrinsic excitability \citep{espositoNeuronal2005, piattiNeurogenesis2013} and inhibitory integration
 \citep{espositoNeuronal2005, aimoneRegulation2014} that accompany maturation are not represented. Each variant was presented with
 30 sets of 10 input patterns, a set being one randomly generated reference pattern together with 9 derivatives of it graded from
@@ -820,15 +819,14 @@ delivered to the same number of iGCs at every level and adds a roughly constant 
 baseline iGC rate rises about elevenfold across the connectivity range, so the pulse raises that rate some thirtyfold at the
 lowest connectivity and about fourfold at the highest. The gain in GC population sparsity produced by the pulse falls over the
 same range (Online Resource~1, Figure~S4). The sparsification that follows a brief activation of adult-born GCs would therefore be
-expected to depend on how far the activated cells have integrated into the circuit, and to be largest for the least mature of
-them.
+expected to depend on how much entorhinal input the activated cells receive, and to be largest when that input is weakest.
 
 Several simplifications bound these results. Each neuron is reduced to a single compartment, so the dendritic processing that
 controls GC sparsity and separation \citep{chavlisDendrites2017}, and that varies across GC subtypes \citep{maoExcitatory2025}, is
 not represented. The interneuron repertoire is minimal, comprising a single BC and HIPP type in the DG and one inhibitory type in
 CA3 \citep{kopsickFormation2024}, a likely source of the unresolved mGC response. The iGCs are represented as a single static
-population, so the different EC$\to$iGC connection probabilities sample the maturation range rather than following cells through
-it, and they vary only their EC input, while their intrinsic properties, dendritic structure and inhibitory inputs are held fixed. Another
+population, and the different EC$\to$iGC connection probabilities vary only their EC input, while their intrinsic properties,
+dendritic structure and inhibitory inputs are held fixed, so maturation itself is not simulated. Another
 limitation of this study is that the direct iGC$\to$mGC projection is purely inhibitory, whereas it can also have an excitatory
 component when many iGCs fire together \citep{lunaAdultborn2019}, so including this excitation could weaken the separation gains
 reported here, particularly in the CA3.
