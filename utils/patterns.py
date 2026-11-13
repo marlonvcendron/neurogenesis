@@ -95,7 +95,7 @@ def orthogonalization_degree(a, b):
   correlation = correlation_degree(a, b)
   return (1 - correlation) / 2
 
-# Distance between two patterns
+# Pattern distance of Kim & Lim (orthogonalization divided by the mean activation); no longer used for S_D
 def pattern_distance(a, b):
   avg_ad = average_activation_degree(a, b)
 
@@ -105,16 +105,17 @@ def pattern_distance(a, b):
 
   return orthogonalization_degree(a, b) / avg_ad
 
-# Pattern separation degree given two input patterns and two output patterns
+# Pattern separation degree given two input patterns and two output patterns: the ratio of the output to the input
+# orthogonalization degree, independent of how many cells are active
 def pattern_separation_degree(in_1, in_2, out_1, out_2):
-  in_distance = pattern_distance(in_1, in_2)
-  out_distance = pattern_distance(out_1, out_2)
+  in_orthogonalization = orthogonalization_degree(in_1, in_2)
+  out_orthogonalization = orthogonalization_degree(out_1, out_2)
 
-  if(in_distance == 0):
-    print('Warning: in_distance is 0')
-    return out_distance
+  if(in_orthogonalization == 0):
+    print('Warning: in_orthogonalization is 0')
+    return out_orthogonalization
 
-  return out_distance / in_distance 
+  return out_orthogonalization / in_orthogonalization
 
 # Pattern integration degree given two input patterns and two output patterns
 def pattern_integration_degree(in_1, in_2, out_1, out_2):
