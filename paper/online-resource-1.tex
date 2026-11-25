@@ -250,6 +250,33 @@ $\vcenter{\hbox{\includegraphics[height=1.5em]{hipp.png}}}$ HIPP
         bin.}\label{fig:frequency_spectra}
 \end{figure}
 
+%% =====================================================================
+%% Figure S5 -- sensitivity to the synaptic scaling factor s
+%% =====================================================================
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{supplementary_figures/scale_sensitivity.pdf}
+    \caption{Sensitivity of the main results to the synaptic scaling factor $s$. \textbf{(a)} mGC activation and pattern
+        separation degree $\mathcal{S}_D$ of \textbf{(b)} the mGCs, \textbf{(c)} the whole GC population and \textbf{(d)} the
+        pCA3 cells, for the control network (black dashed line) and neurogenesis networks at 10, 50 and 100\% EC$\to$iGC
+        connection probability. Each point is the mean over five pattern sets and the shaded bands show the standard error of the
+        mean. The grey band marks $s$ from 9 to 11, the vertical line the value used in the main text ($s = 10$) and the dotted
+        line $\mathcal{S}_D = 1$. At $s = 5$ the mGCs are silent, so their separation degree is undefined.}\label{fig:scale_sensitivity}
+\end{figure}
+
+%% =====================================================================
+%% Figure S6 -- iGC responses to the current steps used in the fit
+%% =====================================================================
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{supplementary_figures/igc_fit_comparison.pdf}
+    \caption{Responses of the model iGC to the current steps used to fit its parameters. \textbf{(a)} Membrane potential during
+        \SI{500}{\milli\second} depolarizing steps (grey) of 20, 40, 60 and \SI{80}{\pico\ampere}, simulated with the parameters
+        of Table~2 of the main text and the same integration method as the network. \textbf{(b)} Number of spikes during the step
+        for the model and for the iGCs recorded by \citet{espositoNeuronal2005}. The model produces 2, 5, 9 and 12 spikes against
+        the target 1, 5, 10 and 16.}\label{fig:igc_fit}
+\end{figure}
+
 \bibliographystyle{sn-basic}
 \bibliography{sn-bibliography}
 
