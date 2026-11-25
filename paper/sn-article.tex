@@ -332,7 +332,8 @@ between the simulated and target spike counts during \SI{500}{\milli\second} dep
 \SI{80}{\pico\ampere} (1, 5, 10 and 16 spikes, respectively), together with the latency of the first spike at
 \SI{20}{\pico\ampere} (about \SI{140}{\milli\second}) and the variability of the interspike intervals at \SI{40}{\pico\ampere}.
 The resulting parameters (Table~\ref{tab:izhikevich_neuron_params}) approximate these targets, producing 2, 5, 9 and 12 spikes at
-the four current steps, with the first spike at \SI{20}{\pico\ampere} occurring at about \SI{200}{\milli\second}. The HIPP
+the four current steps, with the first spike at \SI{20}{\pico\ampere} occurring at about \SI{200}{\milli\second} (Online
+Resource 1, Figure S6). The HIPP
 parameters provided by Hippocampome.org reproduce a rebound burst firing, in which a burst of spikes occurs following the
 termination of the hyperpolarization. However, strong hyperpolarization produced excessively prolonged bursts that destabilized
 the network simulations. Therefore, the HIPP parameters were instead adopted from \citet{modakIzhikevich2018}.
@@ -658,12 +659,13 @@ likely due to the stronger winner-take-all competition driven by the iGCs \citep
 similarity, the mGC output orthogonalization changed gradually with that of the input, without abrupt transitions, exceeded it for
 all but the least similar inputs, where both approach the value of uncorrelated patterns, and rose with neurogenesis most for the
 most similar inputs (Online Resource~1, Figure~S1). Taken on their own, the iGC outputs separate their inputs less than the mGCs
-at every level, and hardly at all at the lowest connection probability ($\mathcal{S}_D$ rising from $0.99$ to $1.78$). When the
-whole GC population is considered together, however, pattern separation remains above one but decreases with the EC$\to$iGC
-connection probability (from $\mathcal{S}_D = 2.19$ to $1.17$; $\rho = -1.00$, $p < 10^{-6}$), as the mean pairwise correlation
-between output patterns rises from $0.14$ to $0.55$. Since the role of iGCs is thought to be the modulation of network activity
-rather than the encoding of information~\citep{mchughAdultborn2022, folszAdultborn2023}, the relevant quantity is the separation
-achieved by the encoding population, the mGCs, which is enhanced by neurogenesis.
+at every level, and hardly at all at the lowest connection probability ($\mathcal{S}_D$ rising from $0.99$ to $1.78$). At the
+highest connection probability, the iGCs made up 58\% of the active GCs but only 11\% of the GCs whose state differed between two
+patterns. When the whole GC population is considered together, however, pattern separation remains above one but decreases with
+the EC$\to$iGC connection probability (from $\mathcal{S}_D = 2.19$ to $1.17$; $\rho = -1.00$, $p < 10^{-6}$), as the mean pairwise
+correlation between output patterns rises from $0.14$ to $0.55$. Since the role of iGCs is thought to be the modulation of network
+activity rather than the encoding of information~\citep{mchughAdultborn2022, folszAdultborn2023}, the relevant quantity is the
+separation achieved by the encoding population, the mGCs, which is enhanced by neurogenesis.
 
 The same analysis applied to the pCA3 population (Figures~\ref{fig:ca3-activity} and~\ref{fig:ca3-separation}) shows that its mean
 activation also decreases with neurogenesis and with the EC$\to$iGC connection probability, from 29.7\% to 24.1\%, while its
@@ -830,8 +832,9 @@ encoders.
 Additional supporting results are provided in Online Resource 1, which reports the \textit{in vivo} and model firing rates and
 activation levels for every cell type (Table S1), the output against the input orthogonalization of the mGCs and pCA3 cells at
 each input similarity (Figure S1), the population sparsity measured with the Hoyer index as a cross-validation of the Gini results (Figure S2), the population sparsity immediately before and after direct
-iGC activation for each EC$\to$iGC connection probability (Figure S3), and the post-pulse population rate and power spectrum of every cell type
-(Figure S4).
+iGC activation for each EC$\to$iGC connection probability (Figure S3), the post-pulse population rate and power spectrum of every cell type
+(Figure S4), the sensitivity of the main results to the synaptic scaling factor (Figure S5), and the responses of the model iGC to the
+current steps used to fit its parameters (Figure S6).
 
 \bmhead{Acknowledgements}
 
