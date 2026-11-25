@@ -1,4 +1,4 @@
-\begin{thebibliography}{51}
+\begin{thebibliography}{54}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{{#1}}
 \providecommand{\urlprefix}{URL }
@@ -24,15 +24,15 @@ Altman J, Das GD (1965) Autoradiographic and histological evidence of postnatal
 
 \bibitem[{Amaral et~al.(1990)Amaral, Ishizuka, and
   Claiborne}]{amaralChapter1990}
-Amaral DG, Ishizuka N, Claiborne B (1990) Neurons, numbers and the hippocampal
-  network. In: Progress in {{Brain Research}}, vol~83. Elsevier, p 1--11,
-  \doi{10.1016/S0079-6123(08)61237-6}
+Amaral DG, Ishizuka N, Claiborne B (1990) Chapter 1 {{Chapter Neurons}},
+  numbers and the hippocampal network. In: Progress in {{Brain Research}},
+  vol~83. Elsevier, p 1--11, \doi{10.1016/S0079-6123(08)61237-6}
 
 \bibitem[{Amaral et~al.(2007)Amaral, Scharfman, and
   Lavenex}]{amaralDentate2007}
 Amaral DG, Scharfman HE, Lavenex P (2007) The dentate gyrus: Fundamental
   neuroanatomical organization (dentate gyrus for dummies). In: Progress in
-  {{Brain Research}}, vol 163. Elsevier, p 3--22,
+  {{Brain Research}}, vol 163. Elsevier, p 3--790,
   \doi{10.1016/S0079-6123(07)63001-5}
 
 \bibitem[{Berdugo-Vega et~al.(2023)Berdugo-Vega, Dhingra, and
@@ -41,6 +41,12 @@ Berdugo-Vega G, Dhingra S, Calegari F (2023) Sharpening the blades of the
   dentate gyrus: How adult-born neurons differentially modulate diverse aspects
   of hippocampal learning and memory. The EMBO Journal 42(22):e113524.
   \doi{10.15252/embj.2023113524}
+
+\bibitem[{Braganza et~al.(2020)Braganza, {Mueller-Komorowska}, Kelly, and
+  Beck}]{braganzaQuantitative2020}
+Braganza O, {Mueller-Komorowska} D, Kelly T, et~al (2020) Quantitative
+  properties of a feedback circuit predict frequency-dependent pattern
+  separation. eLife 9:e53148. \doi{10.7554/eLife.53148}
 
 \bibitem[{Butcher(1996)}]{butcherHistory1996}
 Butcher J (1996) A history of {{Runge-Kutta}} methods. Applied Numerical
@@ -51,11 +57,17 @@ Cameron HA, Mckay RD (2001) Adult neurogenesis produces a large pool of new
   granule cells in the dentate gyrus. Journal of Comparative Neurology
   435(4):406--417. \doi{10.1002/cne.1040}
 
+\bibitem[{{Cayco-Gajic} and Silver(2019)}]{cayco-gajicReevaluating2019}
+{Cayco-Gajic} NA, Silver RA (2019) Re-evaluating circuit mechanisms underlying
+  pattern separation. Neuron 101(4):584--602.
+  \doi{10.1016/j.neuron.2019.01.044}
+
 \bibitem[{Chavlis et~al.(2017)Chavlis, Petrantonakis, and
   Poirazi}]{chavlisDendrites2017}
 Chavlis S, Petrantonakis PC, Poirazi P (2017) Dendrites of dentate gyrus
-  granule cells contribute to pattern separation by controlling sparsity.
-  Hippocampus 27(1):89--110. \doi{10.1002/hipo.22675}
+  granule cells contribute to pattern separation by controlling sparsity:
+  {{DENDRITIC ROLE IN PATTERN SEPARATION}}. Hippocampus 27(1):89--110.
+  \doi{10.1002/hipo.22675}
 
 \bibitem[{Coultrip et~al.(1992)Coultrip, Granger, and
   Lynch}]{coultripCortical1992}
@@ -90,7 +102,15 @@ F{\"o}lsz O, Trouche S, Croset V (2023) Adult-born neurons add flexibility to
 
 \bibitem[{Gini(1921)}]{giniMeasurement1921}
 Gini C (1921) Measurement of {{Inequality}} of {{Incomes}}. The Economic
-  Journal 31(121):124--126. \doi{10.2307/2223319}
+  Journal 31(121):124--126. \doi{10.2307/2223319},
+  {\href{https://arxiv.org/abs/2223319}{{2223319}}}
+
+\bibitem[{Guzman et~al.(2021)Guzman, Schl{\"o}gl, Espinoza, Zhang, Suter, and
+  Jonas}]{guzmanHow2021}
+Guzman SJ, Schl{\"o}gl A, Espinoza C, et~al (2021) How connectivity rules and
+  synaptic properties shape the efficacy of pattern separation in the
+  entorhinal cortex--dentate gyrus--{{CA3}} network. Nature Computational
+  Science 1(12):830--842. \doi{10.1038/s43588-021-00157-1}
 
 \bibitem[{Hainmueller and Bartos(2020)}]{hainmuellerDentate2020}
 Hainmueller T, Bartos M (2020) Dentate gyrus circuits for encoding, retrieval
@@ -172,7 +192,7 @@ McNaughton BL, Chen LL, Markus EJ (1991) ``{{Dead Reckoning}},'' {{Landmark
   3(2):190--202. \doi{10.1162/jocn.1991.3.2.190}
 
 \bibitem[{Ming and Song(2011)}]{mingAdult2011}
-Ming GL, Song H (2011) Adult {{Neurogenesis}} in the {{Mammalian Brain}}:
+Ming Gl, Song H (2011) Adult {{Neurogenesis}} in the {{Mammalian Brain}}:
   {{Significant Answers}} and {{Significant Questions}}. Neuron 70(4):687--702.
   \doi{10.1016/j.neuron.2011.05.001}
 
@@ -271,11 +291,11 @@ West MJ, Slomianka L, Gundersen HJG (1991) Unbiased stereological estimation of
   the optical fractionator. The Anatomical Record 231(4):482--497.
   \doi{10.1002/ar.1092310411}
 
-\bibitem[{Wheeler et~al.(2024)Wheeler, Kopsick, Sutton, Tecuatl, Komendantov,
+\bibitem[{Wheeler et~al.(2023)Wheeler, Kopsick, Sutton, Tecuatl, Komendantov,
   Nadella, and Ascoli}]{wheelerHippocampomeorg2023}
-Wheeler DW, Kopsick JD, Sutton N, et~al (2024) Hippocampome.org 2.0 is a
+Wheeler DW, Kopsick JD, Sutton N, et~al (2023) Hippocampome.org v2.0: A
   knowledge base enabling data-driven spiking neural network simulations of
-  rodent hippocampal circuits. eLife 12:RP90597. \doi{10.7554/eLife.90597}
+  rodent hippocampal circuits. \doi{10.7554/eLife.90597.1}
 
 \bibitem[{Yang et~al.(2025)Yang, Sun, and Wang}]{yangDynamic2025}
 Yang K, Sun X, Wang Z (2025) The dynamic impact of adult neurogenesis on

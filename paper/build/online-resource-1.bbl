@@ -99,10 +99,10 @@ Oliva A, {Fern{\'a}ndez-Ruiz} A, Buzs{\'a}ki G, et~al (2016) Role of
   {{Hippocampal CA2 Region}} in {{Triggering Sharp-Wave Ripples}}. Neuron
   91(6):1342--1355. \doi{10.1016/j.neuron.2016.08.008}
 
-\bibitem[{Senzai and Buzs{\'a}ki(2016)}]{senzaiExtracellular2016}
-Senzai Y, Buzs{\'a}ki G (2016) Extracellular recordings of dentate granule
+\bibitem[{Senzai and {Gyorgy Buzsaki}(2016)}]{senzaiExtracellular2016}
+Senzai Y, {Gyorgy Buzsaki} (2016) Extracellular recordings of dentate granule
   cells, mossy cells and {{CA3}} neurons during spatial navigation and sleep in
-  mice. CRCNS.org, \doi{10.6080/K0VX0DFT}
+  mice. \doi{10.6080/K0VX0DFT}
 
 \bibitem[{Tukker et~al.(2013)Tukker, Laszt{\'o}czi, Katona, Roberts, Pissadaki,
   Dalezios, M{\'a}rton, Zhang, Klausberger, and Somogyi}]{tukkerDistinct2013}
@@ -112,11 +112,11 @@ Tukker JJ, Laszt{\'o}czi B, Katona L, et~al (2013) Distinct {{Dendritic
   Journal of Neuroscience 33(16):6809--6825.
   \doi{10.1523/JNEUROSCI.5052-12.2013}
 
-\bibitem[{Wheeler et~al.(2024)Wheeler, Kopsick, Sutton, Tecuatl, Komendantov,
+\bibitem[{Wheeler et~al.(2023)Wheeler, Kopsick, Sutton, Tecuatl, Komendantov,
   Nadella, and Ascoli}]{wheelerHippocampomeorg2023}
-Wheeler DW, Kopsick JD, Sutton N, et~al (2024) Hippocampome.org 2.0 is a
+Wheeler DW, Kopsick JD, Sutton N, et~al (2023) Hippocampome.org v2.0: A
   knowledge base enabling data-driven spiking neural network simulations of
-  rodent hippocampal circuits. eLife 12:RP90597. \doi{10.7554/eLife.90597}
+  rodent hippocampal circuits. \doi{10.7554/eLife.90597.1}
 
 \bibitem[{Yuan et~al.(2017)Yuan, Meyer, Benkowitz, Savanthrapadian,
   {Ansel-Bollepalli}, Foggetti, Wulff, Alcami, Elgueta, and
