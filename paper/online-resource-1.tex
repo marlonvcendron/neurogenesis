@@ -161,18 +161,19 @@ $\vcenter{\hbox{\includegraphics[height=1.5em]{hipp.png}}}$ HIPP
 \end{table}
 
 %% =====================================================================
-%% Figure S1 -- pattern separation resolved by input similarity
+%% Figure S1 -- output vs input orthogonalization per input similarity
 %% =====================================================================
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.7\linewidth]{supplementary_figures/pattern_separation.pdf}
-    \caption{Pattern separation of the mature granule cells resolved by input similarity. Each curve shows the pattern separation
-        degree $\mathcal{S}_D$ of the mGC population as a function of the similarity between the input patterns, for the control
-        network without neurogenesis (black dashed line) and for neurogenesis networks at representative EC$\to$iGC connection
-        probabilities. Each point is the mean over the 30 pattern sets and the shaded band shows the standard error of the mean. The grey
-        dashed line marks $\mathcal{S}_D = 1$, above which the output patterns are more distinct than their inputs. Separation is
-        strongest for the most similar (most overlapping) inputs, and every neurogenesis network separates better than the control
-        across the whole similarity range.}\label{fig:pattern_separation_similarity}
+    \includegraphics[width=0.9\linewidth]{supplementary_figures/orthogonalization_identity.pdf}
+    \caption{Output against input orthogonalization at each input similarity, for \textbf{(a)} the mGCs and \textbf{(b)} the pCA3
+        cells. Each point is one input similarity level (top axis), from 90\% (left) to 10\% (right), for the control network
+        without neurogenesis (black dashed line) and for neurogenesis networks at representative EC$\to$iGC connection
+        probabilities. Points show the mean over the 30 pattern sets and the error bars the standard error of the mean. The grey
+        dashed line is the identity, above which the output patterns are more distinct than their inputs ($\mathcal{S}_D > 1$).
+        The output orthogonalization lies above the identity for all but the least similar inputs, where input and output both
+        approach the value of uncorrelated patterns, and neurogenesis raises it most for the most similar
+        inputs.}\label{fig:pattern_separation_similarity}
 \end{figure}
 
 %% =====================================================================
@@ -196,21 +197,7 @@ $\vcenter{\hbox{\includegraphics[height=1.5em]{hipp.png}}}$ HIPP
 \end{figure}
 
 %% =====================================================================
-%% Figure S3 -- mGC orthogonalization degree
-%% =====================================================================
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.6\linewidth]{supplementary_figures/mgc_orthogonalization.pdf}
-    \caption{Orthogonalization of the mature granule-cell output as a function of EC$\to$iGC connection probability. The curve shows the
-        orthogonalization degree $\mathcal{O}_D$ of the mGC population, taken as the ratio of the output to the input
-        orthogonalization ($\mathcal{O}^{(out)}/\mathcal{O}^{(in)}$); the shaded band shows the standard error of the mean and the dashed line marks
-        the control network without neurogenesis. The orthogonalization rises with the EC$\to$iGC connection probability, indicating that the mGC
-        outputs become increasingly decorrelated as the iGCs receive more EC input, beyond what the reduction in the number of active
-        cells alone would produce.}\label{fig:mgc_orthogonalization}
-\end{figure}
-
-%% =====================================================================
-%% Figure S4 -- pre/post Gini per EC->iGC connection probability (Wilcoxon)
+%% Figure S3 -- pre/post Gini per EC->iGC connection probability (Wilcoxon)
 %% =====================================================================
 \clearpage
 \begin{figure}[H]
@@ -246,7 +233,7 @@ $\vcenter{\hbox{\includegraphics[height=1.5em]{hipp.png}}}$ HIPP
 \end{figure}
 
 %% =====================================================================
-%% Figure S5 -- post-pulse population rate and power spectrum per cell type
+%% Figure S4 -- post-pulse population rate and power spectrum per cell type
 %% =====================================================================
 \clearpage
 \begin{figure}[H]
