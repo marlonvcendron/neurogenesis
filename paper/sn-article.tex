@@ -128,8 +128,8 @@ pattern separation are confined to the DG. Here, a spiking model of the DG--CA3 
 knowledge base and extended with a population of immature GCs (iGCs). Pattern separation and population sparsity were measured in
 a network without neurogenesis and in networks in which 5\% of the GCs were iGCs, whose afferent input was varied to represent one
 aspect of their gradual integration into the circuit and, with it, their influence on the network; the iGCs were then activated
-directly. Neurogenesis enhanced pattern separation in the mature GCs (mGCs) and pushed CA3 in the same direction, mainly by making
-population activity sparser; direct activation of the iGCs recruited inhibitory interneurons throughout the DG and CA3 and
+directly. Neurogenesis enhanced pattern separation in the mature GCs (mGCs) and in CA3 and made their population activity
+sparser; direct activation of the iGCs recruited inhibitory interneurons throughout the DG and CA3 and
 increased population sparsity, reproducing the effect observed \textit{in vivo}. The sparsifying influence of adult neurogenesis
 can therefore emerge from the known DG--CA3 circuitry and reaches beyond the DG, consistent with a modulatory rather than an
 encoding role for iGCs.}
@@ -179,7 +179,7 @@ This work investigates whether the circuit-wide sparsification observed \textit{
 microcircuitry, using a biophysically detailed spiking model of the DG--CA3 network that includes a population of iGCs. Pattern
 separation and population sparsity were compared between networks with and without iGCs, across a range of EC$\to$iGC connection
 probabilities, and the iGCs were then activated directly to probe their effect on the rest of the circuit. Neurogenesis enhanced
-pattern separation in the mGCs and pushed CA3 in the same direction, mainly by making the population activity sparser. Directly
+pattern separation in the mGCs and in CA3 and made their population activity sparser. Directly
 activating the iGCs recruited inhibitory interneurons throughout the DG and CA3 and increased population sparsity. Together, these
 results support the view of iGCs as modulators that regulate activity across the hippocampal network rather than as encoders
 confined to the DG\@.
@@ -504,22 +504,7 @@ output (GCs or pCA3 cells). The output pattern is a binary vector of length $N$,
 population of an area, be it GCs or pCA3s, whose entries are 1 for neurons that fired at least once during the
 \SI{1000}{\milli\second} window and 0 otherwise\footnote{Computing pattern separation from graded spike counts instead of binary
 activation yields nearly identical results.}. For a pair of patterns $A^{(l)}$
-and $B^{(l)}$, with $l \in \{in, out\}$ for input and output, the pattern distance $D_p^{(l)}$ is defined as:
-
-\begin{equation}
-    \label{eq:dp}
-    D_p^{(l)} = \frac{\mathcal{O}^{(l)}}{D_a^{(l)}}
-\end{equation}
-
-where $\mathcal{O}^{(l)}$ is the orthogonalization degree  and $D_a^{(l)}$ the mean activation of the pair, itself the arithmetic mean of
-the activation degrees of $A^{(l)}$ and $B^{(l)}$:
-
-\begin{equation}
-    \label{eq:da}
-    D_a^{(l)} = \frac{D_a^{(A^{(l)})} + D_a^{(B^{(l)})}}{2}
-\end{equation}
-
-the activation degree of a pattern being its fraction of active neurons. The orthogonalization $\mathcal{O}^{(l)}$, which gauges the
+and $B^{(l)}$, with $l \in \{in, out\}$ for input and output, the orthogonalization degree $\mathcal{O}^{(l)}$, which gauges the
 dissimilarity between the patterns, follows from the Pearson correlation coefficient $\rho^{(l)}$:
 
 \begin{equation}
@@ -539,16 +524,21 @@ with $\Delta a_i^{(l)} = a_i^{(l)} - \langle a^{(l)} \rangle$, $\Delta b_i^{(l)}
 $\langle y \rangle$ the mean over a whole population $y$. Since $\rho^{(l)}$ ranges over $[-1, 1]$, the orthogonalization
 $\mathcal{O}^{(l)}$ ranges over $[0, 1]$ (Equation~\ref{eq:o}).
 
-From the input ($D_p^{(in)}$) and output ($D_p^{(out)}$) distances, the degree of pattern separation $\mathcal{S}_D$ is taken as
-their ratio:
+From the input ($\mathcal{O}^{(in)}$) and output ($\mathcal{O}^{(out)}$) orthogonalization, the degree of pattern separation
+$\mathcal{S}_D$ is taken as their ratio:
 
 \begin{equation}
     \label{eq:sd}
-    \mathcal{S}_D = \frac{D_p^{(out)}}{D_p^{(in)}}
+    \mathcal{S}_D = \frac{\mathcal{O}^{(out)}}{\mathcal{O}^{(in)}}
 \end{equation}
 
 A value $\mathcal{S}_D > 1$ means that the output patterns are more distinct than the inputs, that is, pattern separation, whereas
-$\mathcal{S}_D < 1$ means the opposite, with the output patterns growing more alike than the inputs.
+$\mathcal{S}_D < 1$ means the opposite, with the output patterns growing more alike than the inputs.\ \citet{kimEffect2024} also
+divide the orthogonalization degree by the mean activation of the pair, this would make the measurement of pattern separation
+biased towards sparser signals, here $\mathcal{S}_D$ measures only how differently the patterns are represented, as in
+correlation-based measures of pattern separation \citep{braganzaQuantitative2020, guzmanHow2021}. The activation of each
+population, its fraction of active cells, and its sparsity (Section~\ref{sec:population_sparsity}) are reported separately, as
+properties of the code distinct from its decorrelation \citep{cayco-gajicReevaluating2019}.
 
 \subsection{Quantification of population sparsity}\label{sec:population_sparsity}
 
