@@ -14,16 +14,16 @@ cmap = LinearSegmentedColormap.from_list(
 )
 GROUPS = [
     ("control", "Control", cell_colors["control"], "--"),
-    ("0.1", "iGC 10%", cmap(0.0), "-"),
-    ("0.5", "iGC 50%", cmap(4 / 9), "-"),
-    ("1.0", "iGC 100%", cmap(1.0), "-"),
+    ("0.1", "EC→iGC 10%", cmap(0.0), "-"),
+    ("0.5", "EC→iGC 50%", cmap(4 / 9), "-"),
+    ("1.0", "EC→iGC 100%", cmap(1.0), "-"),
 ]
 
 PANELS = [
-    ("sd_mgc", "mGC pattern separation ($\\mathcal{S}_D$)", True),
     ("act_mgc", "mGC activation (%)", False),
+    ("sd_mgc", "mGC pattern separation ($\\mathcal{S}_D$)", False),
+    ("sd_gc", "All GC pattern separation ($\\mathcal{S}_D$)", False),
     ("sd_pca3", "pCA3 pattern separation ($\\mathcal{S}_D$)", False),
-    ("med_igc", "Median iGC firing rate (Hz)", False),
 ]
 
 
@@ -46,8 +46,6 @@ def main():
         ax.axvspan(9, 11, color="0.9", zorder=0)
         ax.axvline(10, color="0.6", linewidth=1, zorder=0)
         for group, label, color, ls in GROUPS:
-            if key == "med_igc" and group == "control":
-                continue
             rs = sorted(
                 (r for r in rows if r["group"] == group), key=lambda r: r["scale"]
             )
@@ -77,12 +75,11 @@ def main():
         ax.set_xticks([5, 7.5, 10, 15, 20], ["5", "7.5", "10", "15", "20"])
         ax.spines["right"].set_visible(False)
         ax.spines["top"].set_visible(False)
-        panel_label(ax, letter)
+        panel_label(ax, f"({letter})")
 
     axes[0, 0].legend(frameon=False, fontsize=12)
     fig.tight_layout()
     fig.savefig(OUT, format="pdf", bbox_inches="tight")
-    fig.savefig(OUT.replace(".pdf", ".png"), dpi=150, bbox_inches="tight")
     plt.close(fig)
     print(f"Saved {OUT}")
 
