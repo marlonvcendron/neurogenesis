@@ -401,7 +401,9 @@ current is:
 where $V_m$ is the postsynaptic membrane potential and $E$ the reversal potential, set to $E_{inh} = \SI{-86}{\milli\volt}$ for
 inhibitory synapses and $E_{exc} = \SI{0}{\milli\volt}$ for excitatory ones. The constant $s = 10$, applied uniformly to every
 synapse, is a scaling factor required by the reduced size of the network: with so few synapses relative to the rat hippocampus,
-the network would otherwise fall silent. The synaptic currents $I_{syn}$ reaching a neuron are summed into the total current $I$
+the network would otherwise fall silent. Its value was chosen so that the activation of the mGCs and pCA3 cells in the control
+network falls within the \textit{in vivo} ranges (Online Resource 1, Table S1), and the main results held for $s$ from 9 to 11
+(Online Resource 1, Figure S5). The synaptic currents $I_{syn}$ reaching a neuron are summed into the total current $I$
 of its membrane equation (Equation~\ref{eq_izhikevich_1}).
 
 
