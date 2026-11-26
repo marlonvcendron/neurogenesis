@@ -337,11 +337,10 @@ between the simulated and target spike counts during \SI{500}{\milli\second} dep
 \SI{80}{\pico\ampere} (1, 5, 10 and 16 spikes, respectively), together with the latency of the first spike at
 \SI{20}{\pico\ampere} (about \SI{140}{\milli\second}) and the variability of the interspike intervals at \SI{40}{\pico\ampere}.
 The resulting parameters (Table~\ref{tab:izhikevich_neuron_params}) approximate these targets, producing 2, 5, 9 and 12 spikes at
-the four current steps, with the first spike at \SI{20}{\pico\ampere} occurring at about \SI{200}{\milli\second} (Online
-Resource 1, Figure S6). The HIPP
-parameters provided by Hippocampome.org reproduce a rebound burst firing, in which a burst of spikes occurs following the
-termination of the hyperpolarization. However, strong hyperpolarization produced excessively prolonged bursts that destabilized
-the network simulations. Therefore, the HIPP parameters were instead adopted from \citet{modakIzhikevich2018}.
+the four current steps, with the first spike at \SI{20}{\pico\ampere} occurring at about \SI{200}{\milli\second} (Online Resource
+1, Figure S8). The HIPP parameters provided by Hippocampome.org reproduce a rebound burst firing, in which a burst of spikes
+occurs following the termination of the hyperpolarization. However, strong hyperpolarization produced excessively prolonged bursts
+that destabilized the network simulations. Therefore, the HIPP parameters were instead adopted from \citet{modakIzhikevich2018}.
 
 \begin{table*}[htbp]
 \centering
@@ -838,10 +837,11 @@ encoders.
 
 Additional supporting results are provided in Online Resource 1, which reports the \textit{in vivo} and model firing rates and
 activation levels for every cell type (Table S1), the output against the input orthogonalization of the mGCs and pCA3 cells at
-each input similarity (Figure S1), the population sparsity measured with the Hoyer index as a cross-validation of the Gini results (Figure S2), the population sparsity immediately before and after direct
-iGC activation for each EC$\to$iGC connection probability (Figure S3), the post-pulse population rate and power spectrum of every cell type
-(Figure S4), the sensitivity of the main results to the synaptic scaling factor (Figure S5), and the responses of the model iGC to the
-current steps used to fit its parameters (Figure S6).
+each input similarity (Figure S1), the population sparsity measured with the Hoyer index as a cross-validation of the Gini results
+(Figure S2), the population sparsity immediately before and after direct iGC activation for each EC$\to$iGC connection probability
+(Figure S3), the post-pulse population rate and power spectrum of every cell type (Figure S4), the sensitivity of the main results
+to the synaptic scaling factor (Figure S5) and to the number of BCs (Figure S6), their variability across independently generated
+networks (Figure S7), and the responses of the model iGC to the current steps used to fit its parameters (Figure S8).
 
 \bmhead{Acknowledgements}
 
