@@ -12,6 +12,6 @@ def initialize():
     seed()
     np.random.seed()
   else:
-    seed(256)
+    seed(256 if args.network_seed is None else args.network_seed)
     np.random.seed(256)
 
