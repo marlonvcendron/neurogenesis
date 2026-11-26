@@ -266,7 +266,10 @@ Tables~\ref{tab:izhikevich_neuron_params} and~\ref{tab:synapse_params}. For each
 All random number generators were initialized with a fixed seed. The connectivity of each network variant
 (Section~\ref{sec:pattern_separation}) was drawn once, stored and reused in all of its simulations; since the variants differ in
 their iGC connections, those are the only that differ. Every variant received the exact same 30 sets of input patterns, each with
-the same generated Poisson spike trains for each EC neuron.
+the same generated Poisson spike trains for each EC neuron. The control and the 50 and 100\% EC$\to$iGC networks were also
+simulated in 31 independently generated networks, each with newly drawn connectivity and Poisson spike trains from separate random
+number generator seeds and the first two pattern sets, and the effects of neurogenesis on every metric kept their direction
+(Online Resource 1, Figure S7).
 
 \begin{table}[htbp]
 \centering
