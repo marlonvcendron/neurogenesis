@@ -37,7 +37,7 @@ def main():
         mean, sd = per_seed.mean(0), per_seed.std(0, ddof=1)
         ax.errorbar(x, mean, yerr=sd, color=cell_colors[color], linewidth=2, marker="o", markersize=6, capsize=4,
                     zorder=3, label=f"Realizations (n = {len(seeds)}), mean $\\pm$ SD")
-        ax.plot(x, values("main", key), color=cell_colors["control"], linestyle="--", marker="*", markersize=9,
+        ax.plot(x, values("main", key), color=cell_colors["control"], linestyle="--",
                 zorder=4, label="Network of the main results")
         if key.startswith("sd_"):
             ax.axhline(1, color="gray", linestyle=":", linewidth=1.5)
