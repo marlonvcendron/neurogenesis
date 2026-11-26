@@ -1,4 +1,4 @@
-\begin{thebibliography}{55}
+\begin{thebibliography}{58}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{{#1}}
 \providecommand{\urlprefix}{URL }
@@ -166,6 +166,18 @@ Kopsick JD, Kilgore JA, Adam GC, et~al (2024) Formation and retrieval of cell
   {{CA3}} in the mouse hippocampus. Journal of Computational Neuroscience
   52(4):303--321. \doi{10.1007/s10827-024-00881-3}
 
+\bibitem[{Lee et~al.(2004)Lee, Yoganarasimha, Rao, and
+  Knierim}]{leeComparison2004}
+Lee I, Yoganarasimha D, Rao G, et~al (2004) Comparison of population coherence
+  of place cells in hippocampal subfields {{CA1}} and {{CA3}}. Nature
+  430(6998):456--459. \doi{10.1038/nature02739}
+
+\bibitem[{Leutgeb et~al.(2007)Leutgeb, Leutgeb, Moser, and
+  Moser}]{leutgebPattern2007}
+Leutgeb JK, Leutgeb S, Moser MB, et~al (2007) Pattern {{Separation}} in the
+  {{Dentate Gyrus}} and {{CA3}} of the {{Hippocampus}}. Science
+  315(5814):961--966. \doi{10.1126/science.1135801}
+
 \bibitem[{L{\"u}bke et~al.(1998)L{\"u}bke, Frotscher, and
   Spruston}]{lubkeSpecialized1998}
 L{\"u}bke J, Frotscher M, Spruston N (1998) Specialized {{Electrophysiological
@@ -278,6 +290,10 @@ Sloviter RS, L{\o}mo T (2012) Updating the {{Lamellar Hypothesis}} of
   Goodman}]{stimbergBrian2019a}
 Stimberg M, Brette R, Goodman DF (2019) Brian 2, an intuitive and efficient
   neural simulator. eLife 8:e47314. \doi{10.7554/eLife.47314}
+
+\bibitem[{Treves and Rolls(1994)}]{trevesComputational1994}
+Treves A, Rolls ET (1994) Computational analysis of the role of the hippocampus
+  in memory. Hippocampus 4(3):374--391. \doi{10.1002/hipo.450040319}
 
 \bibitem[{Watson et~al.(2025)Watson, {Vargas-Barroso}, {Morse-Mora},
   {Navas-Olive}, Tavakoli, Danzl, Tomschik, R{\"o}ssler, and
