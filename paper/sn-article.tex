@@ -243,10 +243,12 @@ reaching the MC input before the EC one.
 
 BCs ($N_{BC} = 60$) are inhibitory cells that ensure sparse GC activation through winner-take-all competition among them
 \citep{coultripCortical1992, chavlisDendrites2017, kimAdult2024}, such that only the most active GCs remain active in a lamella,
-whereas the others are suppressed. HIPPs ($N_{HIPP} = 60$) also contribute to the sparsity of GC activation by providing a more
-global inhibition to all GCs in a lamella. MCs ($N_{MC} = 100$) are excitatory hilar cells that receive excitation from GCs and
-project back to GCs, BCs, HIPPs and other MCs via cross-lamellar connections. Although direct MC to GC projections are excitatory,
-their net effect is generally inhibitory through the control of BCs and HIPPs~\citep{myersRole2009, scharfmanHilar2013}.
+whereas the others are suppressed. Because of the importance of BCs in the network's inhibition and to make sure this number
+wasn't biasing the results, simulations were also run with 40 and 80 BCs (Online Resource 1, Figure S6). HIPPs ($N_{HIPP} = 60$)
+also contribute to the sparsity of GC activation by providing a more global inhibition to all GCs in a lamella. MCs ($N_{MC} =
+100$) are excitatory hilar cells that receive excitation from GCs and project back to GCs, BCs, HIPPs and other MCs via
+cross-lamellar connections. Although direct MC to GC projections are excitatory, their net effect is generally inhibitory through
+the control of BCs and HIPPs~\citep{myersRole2009, scharfmanHilar2013}.
 
 CA3, unlike the DG, does not follow a lamellar structure in the model, as it forms a far more integrative neural
 network~\citep{pakHippocampal2022, watsonHuman2025}. It holds $N_{pCA3} = 600$ pCA3 cells and $N_{iCA3} = 60$ iCA3 cells, the
