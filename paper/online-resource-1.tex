@@ -261,11 +261,59 @@ $\vcenter{\hbox{\includegraphics[height=1.5em]{hipp.png}}}$ HIPP
         pCA3 cells, for the control network (black dashed line) and neurogenesis networks at 10, 50 and 100\% EC$\to$iGC
         connection probability. Each point is the mean over five pattern sets and the shaded bands show the standard error of the
         mean. The grey band marks $s$ from 9 to 11, the vertical line the value used in the main text ($s = 10$) and the dotted
-        line $\mathcal{S}_D = 1$. At $s = 5$ the mGCs are silent, so their separation degree is undefined.}\label{fig:scale_sensitivity}
+        line $\mathcal{S}_D = 1$. At $s = 5$ the mGCs are silent, so their separation degree is undefined. For $s$ from 9 to 11,
+        the Spearman correlation of $\mathcal{S}_D$ with the EC$\to$iGC connection probability kept its sign (mGCs, $\rho$ from
+        $+0.43$ to $+0.72$; whole GC population, $-0.92$ to $-0.87$; pCA3 cells, $+0.32$ to $+0.58$). Compared with $s = 10$
+        pattern pair by pattern pair (paired Wilcoxon signed-rank test over the 45 pattern pairs of each network, uncorrected),
+        $\mathcal{S}_D$ differed by $-9.0$ to $+6.8\%$ for the mGCs ($p < 0.05$ in 1 of 16 comparisons), $-11.6$ to $+28.3\%$ for
+        the whole GC population (8 of 16) and $-9.1$ to $+11.2\%$ for the pCA3 cells (10 of 16), against changes of $+10.3\%$
+        ($p = 0.002$), $-48.0\%$ ($p < 10^{-13}$) and $+15.4\%$ ($p < 0.001$) produced by neurogenesis (100\% EC$\to$iGC
+        connection probability against the control) at $s = 10$.}\label{fig:scale_sensitivity}
 \end{figure}
 
 %% =====================================================================
-%% Figure S6 -- iGC responses to the current steps used in the fit
+%% Figure S6 -- sensitivity to the number of BCs
+%% =====================================================================
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{supplementary_figures/bc_sensitivity.pdf}
+    \caption{Sensitivity of the main results to the number of BCs, with panels as in Figure~S5, for 40, 60 and 80 BCs (2, 3 and
+        4 per lamella); the vertical line marks the value used in the main text (60). All three counts were simulated with newly
+        drawn connectivity, so the values at 60 BCs differ slightly from those of the main text. Each point is the mean over five
+        pattern sets and the shaded bands show the standard error of the mean. The Spearman correlation of $\mathcal{S}_D$ with
+        the EC$\to$iGC connection probability was $\rho = +0.85$, $+0.54$ and $+0.55$ for the mGCs (40, 60 and 80 BCs; all
+        $p < 0.05$), $-0.87$, $-0.91$ and $-0.85$ for the whole GC population (all $p < 10^{-5}$) and $+0.05$, $+0.36$ and
+        $+0.67$ for the pCA3 cells ($p = 0.82$, $0.11$ and $0.001$). Compared with 60 BCs pattern pair by pattern pair (paired
+        Wilcoxon signed-rank test over the 45 pattern pairs of each network, uncorrected), $\mathcal{S}_D$ differed by $-8.5$ to
+        $+3.9\%$ for the mGCs ($p < 0.05$ in 1 of 8 comparisons), $-8.5$ to $+15.7\%$ for the whole GC population (2 of 8) and
+        $-2.9$ to $+16.1\%$ for the pCA3 cells (4 of 8), against changes of $+9.7\%$ ($p = 0.044$), $-45.1\%$
+        ($p < 10^{-13}$) and $+9.8\%$ ($p = 0.026$) produced by neurogenesis at 60 BCs.}\label{fig:bc_sensitivity}
+\end{figure}
+
+%% =====================================================================
+%% Figure S7 -- variability across independently generated networks
+%% =====================================================================
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{supplementary_figures/network_realizations.pdf}
+    \caption{Variability of the main results across independently generated networks. \textbf{(a)} mGC activation and pattern
+        separation degree $\mathcal{S}_D$ of \textbf{(b)} the mGCs, \textbf{(c)} the whole GC population and \textbf{(d)} the
+        pCA3 cells, for the control network and the networks with 50 and 100\% EC$\to$iGC connection probability. Each of the 31
+        realizations (grey lines) was simulated with newly drawn connectivity and Poisson spike trains and the first two pattern
+        sets of the main results, and each value is the mean over these two pattern sets. The coloured points show the mean
+        $\pm$ standard deviation across realizations, the black dashed line the network of the main results over the same two
+        pattern sets and the dotted line $\mathcal{S}_D = 1$. Across realizations, the coefficient of variation was 15 to 17\% for
+        the mGC activation and 5 to 10\% for $\mathcal{S}_D$. Compared with the control of the same realization (paired Wilcoxon
+        signed-rank test over the 31 realizations), 100\% EC$\to$iGC connection probability changed the mGC activation by
+        $-54.0\%$ (lower in 31 of 31 realizations, $p < 10^{-8}$) and $\mathcal{S}_D$ by $+11.3\%$ for the mGCs (higher in 27 of
+        31, $p < 10^{-6}$), $-41.9\%$ for the whole GC population (lower in 31 of 31, $p < 10^{-8}$) and $+16.0\%$ for the pCA3
+        cells (higher in 28 of 31, $p < 10^{-6}$); at 50\% the changes were $-35.8$, $+7.3$, $-22.7$ and $+9.7\%$ (all
+        $p < 10^{-4}$). The changes in the network of the main results fell within the range of the
+        realizations.}\label{fig:network_realizations}
+\end{figure}
+
+%% =====================================================================
+%% Figure S8 -- iGC responses to the current steps used in the fit
 %% =====================================================================
 \begin{figure}[H]
     \centering
