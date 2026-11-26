@@ -1,4 +1,4 @@
-\begin{thebibliography}{53}
+\begin{thebibliography}{55}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{{#1}}
 \providecommand{\urlprefix}{URL }
@@ -35,6 +35,13 @@ Amaral DG, Scharfman HE, Lavenex P (2007) The dentate gyrus: Fundamental
   {{Brain Research}}, vol 163. Elsevier, p 3--790,
   \doi{10.1016/S0079-6123(07)63001-5}
 
+\bibitem[{Araujo et~al.(2025)Araujo, Parente, Coutinho, {Castelo-Branco},
+  Meurer, and Barbosa}]{araujoSimilarity2025}
+Araujo APdC, Parente JS, Coutinho SLdO, et~al (2025) Between similarity and
+  difference: Network dynamics of the hippocampal-parahippocampal circuitry in
+  pattern separation of male {{Wistar}} rats. Frontiers in Cellular
+  Neuroscience 19:1648536. \doi{10.3389/fncel.2025.1648536}
+
 \bibitem[{Berdugo-Vega et~al.(2023)Berdugo-Vega, Dhingra, and
   Calegari}]{berdugo-vegaSharpening2023}
 Berdugo-Vega G, Dhingra S, Calegari F (2023) Sharpening the blades of the
@@ -56,6 +63,11 @@ Butcher J (1996) A history of {{Runge-Kutta}} methods. Applied Numerical
 Cameron HA, Mckay RD (2001) Adult neurogenesis produces a large pool of new
   granule cells in the dentate gyrus. Journal of Comparative Neurology
   435(4):406--417. \doi{10.1002/cne.1040}
+
+\bibitem[{{Cayco-Gajic} and Silver(2019)}]{cayco-gajicReevaluating2019}
+{Cayco-Gajic} NA, Silver RA (2019) Re-evaluating {{Circuit Mechanisms
+  Underlying Pattern Separation}}. Neuron 101(4):584--602.
+  \doi{10.1016/j.neuron.2019.01.044}
 
 \bibitem[{Chavlis et~al.(2017)Chavlis, Petrantonakis, and
   Poirazi}]{chavlisDendrites2017}
