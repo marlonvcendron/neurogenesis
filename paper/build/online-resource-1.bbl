@@ -1,4 +1,4 @@
-\begin{thebibliography}{20}
+\begin{thebibliography}{21}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{{#1}}
 \providecommand{\urlprefix}{URL }
@@ -17,6 +17,13 @@ Danielson NB, Turi GF, Ladow M, et~al (2017) In {{Vivo Imaging}} of {{Dentate
 Diamantaki M, Frey M, Berens P, et~al (2016) Sparse activity of identified
   dentate granule cells during spatial exploration. eLife 5:e20252.
   \doi{10.7554/eLife.20252}
+
+\bibitem[{Esp{\'o}sito et~al.(2005)Esp{\'o}sito, Piatti, Laplagne, Morgenstern,
+  Ferrari, Pitossi, and Schinder}]{espositoNeuronal2005}
+Esp{\'o}sito MS, Piatti VC, Laplagne DA, et~al (2005) Neuronal
+  {{Differentiation}} in the {{Adult Hippocampus Recapitulates Embryonic
+  Development}}. The Journal of Neuroscience 25(44):10074--10086.
+  \doi{10.1523/JNEUROSCI.3114-05.2005}
 
 \bibitem[{Galloni et~al.(2022)Galloni, Samadzelkava, Hiremath, Oumnov, and
   Milstein}]{galloniRecurrent2022}
