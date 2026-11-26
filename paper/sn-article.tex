@@ -659,24 +659,22 @@ $\to$ mGC\@. For increasing EC$\to$iGC connection probabilities, as mGC activity
 approximately 8\% of the entire GC population (iGCs and mGCs counted together) stays active, similarly to the control model
 without neurogenesis.
 
-Alongside this lower activation, the mGC outputs become less correlated, and the mGC pattern separation degree rose with the
-EC$\to$iGC connection probability, from $\mathcal{S}_D = 2.19$ in the control network to between $2.21$ and $2.50$ with
-neurogenesis (Spearman $\rho = +0.96$, $p < 10^{-5}$; Figure~\ref{fig:dg-separation}), as the mean pairwise correlation between
-mGC output patterns fell from $0.14$ to $0.09$. This gain in orthogonalization follows from the sparser activity: when the control
-outputs were reduced to the activation of the 100\% network by keeping only the cells with the most spikes, the difference in
-$\mathcal{S}_D$ between the two networks disappeared for the mGCs ($-2.7\%$, $p = 0.06$, 24 pattern sets) and the pCA3 cells
-($+0.8\%$, $p = 0.85$, 23 pattern sets; paired Wilcoxon signed-rank test). The stronger winner-take-all competition driven by the
-iGCs \citep{coultripCortical1992} thus separates the patterns by leaving only the most strongly driven mGCs active. Resolved by
-input similarity, the mGC output orthogonalization changed gradually with that of the input, without abrupt transitions, exceeded
-it for all but the least similar inputs, where both approach the value of uncorrelated patterns, and rose with neurogenesis most
-for the most similar inputs (Online Resource~1, Figure~S1). Taken on their own, the iGC outputs separate their inputs less than
-the mGCs at every level, and hardly at all at the lowest connection probability ($\mathcal{S}_D$ rising from $0.99$ to $1.78$). At
-the highest connection probability, the iGCs made up 58\% of the active GCs but only 11\% of the GCs whose state differed between
-two patterns. When the whole GC population is considered together, however, pattern separation remains above one but decreases
-with the EC$\to$iGC connection probability (from $\mathcal{S}_D = 2.19$ to $1.17$; $\rho = -1.00$, $p < 10^{-6}$), as the mean
-pairwise correlation between output patterns rises from $0.14$ to $0.55$. Since the role of iGCs is thought to be the modulation
-of network activity rather than the encoding of information~\citep{mchughAdultborn2022, folszAdultborn2023}, the relevant quantity
-is the separation achieved by the encoding population, the mGCs, which is enhanced by neurogenesis.
+With this lower activation, the mGC outputs became less correlated (mean pairwise correlation from $0.14$ to $0.09$), and the mGC
+separation degree rose with the EC$\to$iGC connection probability, from $\mathcal{S}_D = 2.19$ in the control to between $2.21$
+and $2.50$ (Spearman $\rho = +0.96$, $p < 10^{-5}$; Figure~\ref{fig:dg-separation}). This gain follows from the sparser activity:
+when the control outputs were reduced to the activation of the 100\% network by keeping the cells with the most spikes, the
+difference in $\mathcal{S}_D$ disappeared for the mGCs ($-2.7\%$, $p = 0.06$, 24 pattern sets) and the pCA3 cells ($+0.8\%$,
+$p = 0.85$, 23 pattern sets; paired Wilcoxon signed-rank test). The stronger winner-take-all competition driven by the iGCs
+\citep{coultripCortical1992} thus separates the patterns by leaving only the most strongly driven mGCs active. The mGC output
+orthogonalization changed gradually with that of the input and rose with neurogenesis most for the most similar inputs (Online
+Resource~1, Figure~S1).
+
+The iGCs alone separated their inputs less than the mGCs at every level ($\mathcal{S}_D$ from $0.99$ to $1.78$). At the highest
+connection probability, they made up 58\% of the active GCs but only 11\% of the GCs whose state differed between two patterns,
+so the separation degree of the whole GC population fell with the EC$\to$iGC connection probability (from $2.19$ to $1.17$;
+$\rho = -1.00$, $p < 10^{-6}$), its mean pairwise correlation rising from $0.14$ to $0.55$. Since the iGCs are thought to modulate
+network activity rather than encode information~\citep{mchughAdultborn2022, folszAdultborn2023}, the relevant quantity is the
+separation of the mGCs.
 
 The same analysis applied to the pCA3 population (Figures~\ref{fig:ca3-activity} and~\ref{fig:ca3-separation}) shows that its mean
 activation also decreases with neurogenesis and with the EC$\to$iGC connection probability, from 29.7\% to 24.1\%, while its
