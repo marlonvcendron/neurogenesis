@@ -32,10 +32,12 @@ def compute_sparsity(spike_counts, fn, has_neurogenesis):
 def collect_sparsity(fn, data, groups):
     """Collect mean sparsity and SEM per group for each cell type."""
     group_values = {g: {'mgc': [], 'igc': [], 'pca3': [], 'gc': []} for g in groups}
+    set_means = {g: {'mgc': [], 'igc': [], 'pca3': [], 'gc': []} for g in groups}  # per pattern set, the unit for the SEM
 
     for group in groups:
         has_neurogenesis = 'neurogenesis' in group
         for trial in data[group]:
+            trial_values = {ct: [] for ct in set_means[group]}
             for pattern in trial['patterns'][:-1]:
                 sc = pattern.get('spike_counts', {})
                 if not sc:
@@ -44,6 +46,10 @@ def collect_sparsity(fn, data, groups):
                 for ct in vals:
                     if not np.isnan(vals[ct]):
                         group_values[group][ct].append(vals[ct])
+                        trial_values[ct].append(vals[ct])
+            for ct, v in trial_values.items():
+                if v:
+                    set_means[group][ct].append(np.mean(v))
 
     means = {ct: [] for ct in ['mgc', 'igc', 'pca3', 'gc']}
     errors = {ct: [] for ct in ['mgc', 'igc', 'pca3', 'gc']}
@@ -52,7 +58,8 @@ def collect_sparsity(fn, data, groups):
         for ct in means:
             vals = group_values[group][ct]
             means[ct].append(np.mean(vals) if vals else np.nan)
-            errors[ct].append(sem(vals) if len(vals) > 1 else 0.0)
+            sets = set_means[group][ct]
+            errors[ct].append(sem(sets) if len(sets) > 1 else 0.0)
 
     return means, errors
 
