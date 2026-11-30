@@ -24,15 +24,15 @@ Altman J, Das GD (1965) Autoradiographic and histological evidence of postnatal
 
 \bibitem[{Amaral et~al.(1990)Amaral, Ishizuka, and
   Claiborne}]{amaralChapter1990}
-Amaral DG, Ishizuka N, Claiborne B (1990) Chapter 1 {{Chapter Neurons}},
-  numbers and the hippocampal network. In: Progress in {{Brain Research}},
-  vol~83. Elsevier, p 1--11, \doi{10.1016/S0079-6123(08)61237-6}
+Amaral DG, Ishizuka N, Claiborne B (1990) Neurons, numbers and the hippocampal
+  network. In: Progress in {{Brain Research}}, vol~83. Elsevier, p 1--11,
+  \doi{10.1016/S0079-6123(08)61237-6}
 
 \bibitem[{Amaral et~al.(2007)Amaral, Scharfman, and
   Lavenex}]{amaralDentate2007}
 Amaral DG, Scharfman HE, Lavenex P (2007) The dentate gyrus: Fundamental
   neuroanatomical organization (dentate gyrus for dummies). In: Progress in
-  {{Brain Research}}, vol 163. Elsevier, p 3--790,
+  {{Brain Research}}, vol 163. Elsevier, p 3--22,
   \doi{10.1016/S0079-6123(07)63001-5}
 
 \bibitem[{Araujo et~al.(2025)Araujo, Parente, Coutinho, {Castelo-Branco},
@@ -72,9 +72,8 @@ Cameron HA, Mckay RD (2001) Adult neurogenesis produces a large pool of new
 \bibitem[{Chavlis et~al.(2017)Chavlis, Petrantonakis, and
   Poirazi}]{chavlisDendrites2017}
 Chavlis S, Petrantonakis PC, Poirazi P (2017) Dendrites of dentate gyrus
-  granule cells contribute to pattern separation by controlling sparsity:
-  {{DENDRITIC ROLE IN PATTERN SEPARATION}}. Hippocampus 27(1):89--110.
-  \doi{10.1002/hipo.22675}
+  granule cells contribute to pattern separation by controlling sparsity.
+  Hippocampus 27(1):89--110. \doi{10.1002/hipo.22675}
 
 \bibitem[{Coultrip et~al.(1992)Coultrip, Granger, and
   Lynch}]{coultripCortical1992}
@@ -146,7 +145,7 @@ Kesner RP, Hopkins RO (2006) Mnemonic functions of the hippocampus: {{A}}
 \bibitem[{Kim and Lim(2024{\natexlab{a}})}]{kimAdult2024}
 Kim SY, Lim W (2024{\natexlab{a}}) Adult neurogenesis in the hippocampal
   dentate gyrus affects sparsely synchronized rhythms, associated with pattern
-  separation and integration. Cognitive Neurodynamics
+  separation and integration. Cognitive Neurodynamics 18(5):2311--2321.
   \doi{10.1007/s11571-024-10089-x}
 
 \bibitem[{Kim and Lim(2024{\natexlab{b}})}]{kimEffect2024}
@@ -157,7 +156,8 @@ Kim SY, Lim W (2024{\natexlab{b}}) Effect of adult-born immature granule cells
 \bibitem[{Ko et~al.(2025)Ko, Rong, Ramsaran, Chen, Rashid, Mocle, Dhaliwal,
   Awasthi, Guskjolen, Josselyn, and Frankland}]{koSystems2025}
 Ko SY, Rong Y, Ramsaran AI, et~al (2025) Systems consolidation reorganizes
-  hippocampal engram circuitry. Nature \doi{10.1038/s41586-025-08993-1}
+  hippocampal engram circuitry. Nature 643(8072):735--743.
+  \doi{10.1038/s41586-025-08993-1}
 
 \bibitem[{Kopsick et~al.(2024)Kopsick, Kilgore, Adam, and
   Ascoli}]{kopsickFormation2024}
@@ -194,8 +194,8 @@ Luna VM, Anacker C, Burghardt NS, et~al (2019) Adult-born hippocampal neurons
 
 \bibitem[{Mao et~al.(2025)Mao, Liu, and Sun}]{maoExcitatory2025}
 Mao Y, Liu M, Sun X (2025) Excitatory synaptic integration mechanism of three
-  types of granule cells in the dentate gyrus. Cognitive Neurodynamics 19(1).
-  \doi{10.1007/s11571-025-10226-0}
+  types of granule cells in the dentate gyrus. Cognitive Neurodynamics
+  19(1):40. \doi{10.1007/s11571-025-10226-0}
 
 \bibitem[{McHugh et~al.(2022)McHugh, {Lopes-dos-Santos}, Gava, Hartwich, Tam,
   Bannerman, and Dupret}]{mchughAdultborn2022}
@@ -211,7 +211,7 @@ McNaughton BL, Chen LL, Markus EJ (1991) ``{{Dead Reckoning}},'' {{Landmark
   3(2):190--202. \doi{10.1162/jocn.1991.3.2.190}
 
 \bibitem[{Ming and Song(2011)}]{mingAdult2011}
-Ming Gl, Song H (2011) Adult {{Neurogenesis}} in the {{Mammalian Brain}}:
+Ming GL, Song H (2011) Adult {{Neurogenesis}} in the {{Mammalian Brain}}:
   {{Significant Answers}} and {{Significant Questions}}. Neuron 70(4):687--702.
   \doi{10.1016/j.neuron.2011.05.001}
 
@@ -314,11 +314,11 @@ West MJ, Slomianka L, Gundersen HJG (1991) Unbiased stereological estimation of
   the optical fractionator. The Anatomical Record 231(4):482--497.
   \doi{10.1002/ar.1092310411}
 
-\bibitem[{Wheeler et~al.(2023)Wheeler, Kopsick, Sutton, Tecuatl, Komendantov,
+\bibitem[{Wheeler et~al.(2024)Wheeler, Kopsick, Sutton, Tecuatl, Komendantov,
   Nadella, and Ascoli}]{wheelerHippocampomeorg2023}
-Wheeler DW, Kopsick JD, Sutton N, et~al (2023) Hippocampome.org v2.0: A
+Wheeler DW, Kopsick JD, Sutton N, et~al (2024) Hippocampome.org 2.0 is a
   knowledge base enabling data-driven spiking neural network simulations of
-  rodent hippocampal circuits. \doi{10.7554/eLife.90597.1}
+  rodent hippocampal circuits. eLife 12:RP90597. \doi{10.7554/eLife.90597}
 
 \bibitem[{Yang et~al.(2025)Yang, Sun, and Wang}]{yangDynamic2025}
 Yang K, Sun X, Wang Z (2025) The dynamic impact of adult neurogenesis on
